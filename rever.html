@@ -1,0 +1,3417 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interior Design &amp; Project Portfolio — Nepal</title>
+  <meta name="description" content="Personal portfolio of an Interior Designer, Site Manager, and Graphic Designer based in Nepal with approximately 8 years of professional experience." />
+  <meta property="og:title" content="Interior Design &amp; Project Portfolio — Nepal" />
+  <meta property="og:description" content="Showroom, Kitchen, Residential &amp; Commercial Interior Design, Graphic Design, and Site Management portfolio in Nepal." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FAF7F2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            beige: '#EFE8DC',
+            sand: '#E2D6C3',
+            charcoal: '#1F1D1A',
+            ink: '#2E2A25',
+            brown: '#6E5A4B',
+            umber: '#8C735F',
+            gold: '#B8965A',
+            goldlight: '#D4B982',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', '"Noto Sans Devanagari"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --ivory: #FAF7F2;
+      --beige: #EFE8DC;
+      --sand: #E2D6C3;
+      --charcoal: #1F1D1A;
+      --brown: #6E5A4B;
+      --gold: #B8965A;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: var(--charcoal);
+      font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', 'Noto Sans Devanagari', Georgia, serif;
+    }
+
+    /* Architectural placeholder pattern */
+    .arch-placeholder {
+      background-color: #EFE8DC;
+      background-image:
+        linear-gradient(to right, rgba(110, 90, 75, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(110, 90, 75, 0.07) 1px, transparent 1px);
+      background-size: 28px 28px;
+      position: relative;
+    }
+
+    .arch-corner::before,
+    .arch-corner::after {
+      content: '';
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: rgba(184, 150, 90, 0.7);
+      pointer-events: none;
+    }
+    .arch-corner::before {
+      top: 10px;
+      left: 10px;
+      border-top: 1.5px solid;
+      border-left: 1.5px solid;
+    }
+    .arch-corner::after {
+      bottom: 10px;
+      right: 10px;
+      border-bottom: 1.5px solid;
+      border-right: 1.5px solid;
+    }
+
+    /* Subtle scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #FAF7F2; }
+    ::-webkit-scrollbar-thumb { background: #D4C5B0; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: #B8965A; }
+
+    /* Gallery image never distorted */
+    .photo-natural {
+      object-fit: contain;
+      max-width: 100%;
+      max-height: 100%;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.28s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Lightbox zoom cursor */
+    .zoom-stage {
+      touch-action: none;
+      user-select: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold/25 selection:text-charcoal">
+
+  <!-- Sticky Navigation Bar -->
+  <header id="site-header" class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-sand/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Brand / Name -->
+        <a href="#/" id="nav-brand" class="flex items-center gap-3 min-w-0 group">
+          <span class="w-9 h-9 rounded-full border border-gold/70 bg-beige flex items-center justify-center text-charcoal font-editorial text-lg font-semibold shrink-0 group-hover:border-charcoal transition-colors" id="brand-monogram">ID</span>
+          <div class="min-w-0">
+            <div id="brand-name" class="font-editorial text-lg sm:text-xl font-semibold tracking-tight text-charcoal truncate leading-tight">Studio Portfolio</div>
+            <div id="brand-sub" class="text-[11px] uppercase tracking-[0.16em] text-brown truncate">Nepal</div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink" aria-label="Primary Navigation">
+          <a href="#/" data-nav="home" class="nav-link hover:text-gold transition-colors py-1" data-i18n="nav_home">Home</a>
+          <a href="#/projects" data-nav="projects" class="nav-link hover:text-gold transition-colors py-1" data-i18n="nav_projects">Projects</a>
+          <a href="#/about" data-nav="about" class="nav-link hover:text-gold transition-colors py-1" data-i18n="nav_about">About</a>
+          <a href="#/contact" data-nav="contact" class="nav-link hover:text-gold transition-colors py-1" data-i18n="nav_contact">Contact</a>
+          <a href="#/admin" data-nav="admin" class="nav-link inline-flex items-center gap-1.5 text-brown hover:text-charcoal transition-colors py-1">
+            <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
+            <span data-i18n="nav_admin">Admin</span>
+          </a>
+        </nav>
+
+        <!-- Right Controls: Language Switcher + Share QR + Mobile Menu -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <!-- Language Switcher -->
+          <div class="inline-flex items-center rounded-full border border-sand bg-beige/70 p-0.5 text-xs font-medium" role="group" aria-label="Language Switcher">
+            <button type="button" id="lang-en-btn" class="px-2.5 py-1 rounded-full transition-colors">EN</button>
+            <button type="button" id="lang-ne-btn" class="px-2.5 py-1 rounded-full transition-colors">नेपाली</button>
+          </div>
+
+          <!-- Quick QR / Share Button -->
+          <button type="button" id="header-qr-btn" class="p-2 rounded-full border border-sand bg-ivory hover:bg-beige text-charcoal transition-colors" title="Share &amp; QR Code" aria-label="Share and QR Code">
+            <i data-lucide="qr-code" class="w-4 h-4"></i>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button type="button" id="mobile-menu-btn" class="md:hidden p-2 rounded-lg border border-sand bg-ivory hover:bg-beige text-charcoal transition-colors" aria-label="Toggle Menu" aria-expanded="false">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-sand bg-ivory px-4 py-4 space-y-1">
+      <a href="#/" data-nav="home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoal hover:bg-beige" data-i18n="nav_home">Home</a>
+      <a href="#/projects" data-nav="projects" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoal hover:bg-beige" data-i18n="nav_projects">Projects</a>
+      <a href="#/about" data-nav="about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoal hover:bg-beige" data-i18n="nav_about">About</a>
+      <a href="#/contact" data-nav="contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoal hover:bg-beige" data-i18n="nav_contact">Contact</a>
+      <a href="#/admin" data-nav="admin" class="mobile-nav-link flex items-center gap-2 px-3 py-2.5 rounded-lg text-sm font-medium text-brown hover:bg-beige">
+        <i data-lucide="shield-check" class="w-4 h-4 text-gold"></i>
+        <span data-i18n="nav_admin">Admin Dashboard</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Dynamic View Container -->
+  <main id="app-main" class="flex-1 w-full"></main>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-ivory/80 border-t border-charcoal mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+        <div>
+          <div id="footer-brand-name" class="font-editorial text-2xl text-ivory font-medium">Studio Portfolio</div>
+          <p id="footer-title" class="text-xs uppercase tracking-[0.16em] text-goldlight mt-1">Interior Designer | Site Manager | Graphic Designer</p>
+          <p class="text-sm text-ivory/60 mt-3 max-w-xs" data-i18n="footer_tagline">Crafting timeless residential, commercial, and showroom spaces across Nepal.</p>
+        </div>
+
+        <div class="flex flex-col space-y-2 text-sm">
+          <div class="text-xs uppercase tracking-[0.16em] text-goldlight mb-1" data-i18n="footer_navigation">Navigation</div>
+          <a href="#/" class="hover:text-ivory transition-colors" data-i18n="nav_home">Home</a>
+          <a href="#/projects" class="hover:text-ivory transition-colors" data-i18n="nav_projects">Projects</a>
+          <a href="#/about" class="hover:text-ivory transition-colors" data-i18n="nav_about">About</a>
+          <a href="#/contact" class="hover:text-ivory transition-colors" data-i18n="nav_contact">Contact</a>
+          <a href="#/admin" class="hover:text-ivory transition-colors" data-i18n="nav_admin">Admin Dashboard</a>
+        </div>
+
+        <div class="space-y-3">
+          <div class="text-xs uppercase tracking-[0.16em] text-goldlight" data-i18n="footer_share_title">Share Portfolio</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="footer-copy-link-btn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-ivory/20 hover:border-gold text-xs font-medium text-ivory transition-colors">
+              <i data-lucide="link" class="w-3.5 h-3.5 text-goldlight"></i>
+              <span data-i18n="btn_copy_link">Copy Portfolio Link</span>
+            </button>
+            <button type="button" id="footer-qr-btn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-ivory/20 hover:border-gold text-xs font-medium text-ivory transition-colors">
+              <i data-lucide="qr-code" class="w-3.5 h-3.5 text-goldlight"></i>
+              <span data-i18n="btn_qr_card">QR &amp; Business Card</span>
+            </button>
+          </div>
+          <p id="footer-storage-badge" class="text-[11px] text-ivory/50 pt-1"></p>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-ivory/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ivory/50">
+        <span id="footer-copyright">&copy; 2026 Portfolio Studio &middot; Nepal</span>
+        <span data-i18n="footer_photo_note">All project photographs are original works uploaded by the portfolio owner.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-charcoal/95 backdrop-blur-md flex flex-col" role="dialog" aria-modal="true" aria-label="Full-Screen Image Viewer">
+    <!-- Lightbox Top Bar -->
+    <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-ivory/10 text-ivory shrink-0">
+      <div class="flex items-center gap-3 min-w-0">
+        <span id="lb-counter" class="text-xs font-medium px-2.5 py-1 rounded-full bg-ivory/10 text-goldlight shrink-0">1 of 1</span>
+        <span id="lb-angle" class="text-xs uppercase tracking-wider text-ivory/70 truncate"></span>
+      </div>
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button type="button" id="lb-zoom-out" class="p-2 rounded-lg hover:bg-ivory/10 text-ivory transition-colors" title="Zoom Out" aria-label="Zoom Out">
+          <i data-lucide="zoom-out" class="w-4 h-4"></i>
+        </button>
+        <span id="lb-zoom-level" class="text-xs font-mono text-ivory/80 w-12 text-center">100%</span>
+        <button type="button" id="lb-zoom-in" class="p-2 rounded-lg hover:bg-ivory/10 text-ivory transition-colors" title="Zoom In" aria-label="Zoom In">
+          <i data-lucide="zoom-in" class="w-4 h-4"></i>
+        </button>
+        <button type="button" id="lb-zoom-reset" class="px-2.5 py-1.5 rounded-lg hover:bg-ivory/10 text-xs text-ivory/80 transition-colors" data-i18n="btn_reset">Reset</button>
+        <button type="button" id="lb-close" class="ml-2 p-2 rounded-lg bg-ivory/10 hover:bg-ivory/20 text-ivory transition-colors" title="Close (Esc)" aria-label="Close Full-Screen Viewer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Lightbox Stage -->
+    <div id="lb-stage" class="zoom-stage relative flex-1 overflow-hidden flex items-center justify-center p-4 sm:p-8">
+      <button type="button" id="lb-prev" class="absolute left-3 sm:left-6 z-20 p-3 rounded-full bg-charcoal/70 hover:bg-charcoal border border-ivory/20 text-ivory transition-colors" aria-label="Previous Image">
+        <i data-lucide="chevron-left" class="w-6 h-6"></i>
+      </button>
+
+      <img id="lb-img" src="" alt="" class="max-w-full max-h-full object-contain transition-transform duration-150 select-none" draggable="false" />
+
+      <button type="button" id="lb-next" class="absolute right-3 sm:right-6 z-20 p-3 rounded-full bg-charcoal/70 hover:bg-charcoal border border-ivory/20 text-ivory transition-colors" aria-label="Next Image">
+        <i data-lucide="chevron-right" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Lightbox Caption Bar -->
+    <div class="px-4 sm:px-6 py-3 border-t border-ivory/10 text-center text-sm text-ivory/85 shrink-0 min-h-[48px] flex items-center justify-center">
+      <span id="lb-caption"></span>
+    </div>
+  </div>
+
+  <!-- QR & Share Modal -->
+  <div id="qr-modal" class="fixed inset-0 z-50 hidden bg-charcoal/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="QR Code and Share">
+    <div class="bg-ivory border border-sand rounded-2xl max-w-md w-full p-6 shadow-2xl fade-in relative">
+      <button type="button" id="qr-modal-close" class="absolute top-4 right-4 p-1.5 rounded-lg text-brown hover:bg-beige transition-colors" aria-label="Close">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium" data-i18n="qr_modal_eyebrow">Business Card &amp; Sharing</div>
+      <h3 id="qr-modal-title" class="font-editorial text-2xl font-semibold text-charcoal mt-1" data-i18n="qr_modal_title">Scan or Share Portfolio</h3>
+      <p id="qr-modal-subtitle" class="text-xs text-brown mt-1 break-all"></p>
+
+      <div class="mt-5 flex flex-col items-center justify-center bg-white border border-sand rounded-xl p-5">
+        <canvas id="qr-modal-canvas" width="220" height="220" class="w-48 h-48"></canvas>
+        <p class="text-[11px] text-brown mt-3 text-center" data-i18n="qr_scan_hint">Scannable on iPhone &amp; Android camera apps</p>
+      </div>
+
+      <div class="mt-5 grid grid-cols-2 gap-2.5">
+        <button type="button" id="qr-copy-url-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-charcoal text-ivory text-xs font-medium hover:bg-ink transition-colors">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span data-i18n="btn_copy_link">Copy Link</span>
+        </button>
+        <button type="button" id="qr-download-png-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-sand bg-beige hover:bg-sand text-charcoal text-xs font-medium transition-colors">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span data-i18n="btn_download_qr">Download PNG</span>
+        </button>
+      </div>
+      <button type="button" id="qr-native-share-btn" class="mt-2.5 w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-gold/60 text-charcoal hover:bg-beige/60 text-xs font-medium transition-colors">
+        <i data-lucide="share-2" class="w-3.5 h-3.5 text-gold"></i>
+        <span data-i18n="btn_share_device">Share via Device / Social</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- In-Page Confirmation Modal (replaces window.confirm) -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden bg-charcoal/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-ivory border border-sand rounded-2xl max-w-sm w-full p-6 shadow-2xl fade-in">
+      <h3 id="confirm-title" class="font-editorial text-2xl font-semibold text-charcoal">Confirm Action</h3>
+      <p id="confirm-message" class="text-sm text-brown mt-2"></p>
+      <div class="mt-6 flex items-center justify-end gap-2.5">
+        <button type="button" id="confirm-cancel" class="px-4 py-2 rounded-lg border border-sand bg-ivory hover:bg-beige text-sm text-charcoal transition-colors" data-i18n="btn_cancel">Cancel</button>
+        <button type="button" id="confirm-ok" class="px-4 py-2 rounded-lg bg-red-700 hover:bg-red-800 text-sm text-white font-medium transition-colors" data-i18n="btn_confirm_delete">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <script>
+    /* =========================================================================
+       1. PURE-JS SCANNABLE QR CODE GENERATOR (ISO/IEC 18004, Byte Mode, EC-M)
+       Zero external CDN dependencies — works 100% offline for business cards.
+    ========================================================================= */
+    const MiniQR = (function () {
+      const EXP = new Uint8Array(512);
+      const LOG = new Uint8Array(256);
+      let x = 1;
+      for (let i = 0; i < 255; i++) {
+        EXP[i] = x;
+        LOG[x] = i;
+        x = (x << 1) ^ (x & 128 ? 0x11d : 0);
+      }
+      for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+
+      function gfMul(a, b) {
+        return a === 0 || b === 0 ? 0 : EXP[LOG[a] + LOG[b]];
+      }
+
+      function rsPoly(ecCount) {
+        let p = [1];
+        for (let i = 0; i < ecCount; i++) {
+          const next = new Array(p.length + 1).fill(0);
+          for (let j = 0; j < p.length; j++) {
+            next[j] ^= p[j];
+            next[j + 1] ^= gfMul(p[j], EXP[i]);
+          }
+          p = next;
+        }
+        return p;
+      }
+
+      function rsEncode(data, ecCount) {
+        const gen = rsPoly(ecCount);
+        const res = new Uint8Array(data.length + ecCount);
+        res.set(data);
+        for (let i = 0; i < data.length; i++) {
+          const factor = res[i];
+          if (factor !== 0) {
+            for (let j = 0; j < gen.length; j++) {
+              res[i + j] ^= gfMul(gen[j], factor);
+            }
+          }
+        }
+        return res.slice(data.length);
+      }
+
+      // Version tables for EC Level M (versions 1 to 10)
+      // [totalCodewords, ecPerBlock, blocksGroup1, dataPerBlock1, blocksGroup2, dataPerBlock2, alignPositions]
+      const VERSIONS = {
+        1:  [26,  10, 1, 16, 0, 0,  []],
+        2:  [44,  16, 1, 28, 0, 0,  [6, 18]],
+        3:  [70,  26, 1, 44, 0, 0,  [6, 22]],
+        4:  [100, 18, 2, 32, 0, 0,  [6, 26]],
+        5:  [134, 24, 2, 43, 0, 0,  [6, 30]],
+        6:  [172, 16, 4, 27, 0, 0,  [6, 34]],
+        7:  [196, 18, 4, 31, 0, 0,  [6, 22, 38]],
+        8:  [242, 22, 2, 38, 2, 39, [6, 24, 42]],
+        9:  [292, 22, 3, 36, 2, 37, [6, 26, 46]],
+        10: [346, 26, 4, 43, 1, 44, [6, 28, 50]],
+      };
+
+      function encodeText(text) {
+        const bytes = new TextEncoder().encode(text);
+        let ver = 1;
+        for (; ver <= 10; ver++) {
+          const [, , b1, d1, b2, d2] = VERSIONS[ver];
+          const dataCap = b1 * d1 + b2 * d2;
+          const headerBytes = ver < 10 ? 2 : 3;
+          if (bytes.length + headerBytes <= dataCap) break;
+        }
+        if (ver > 10) ver = 10;
+
+        const [, ecPerBlock, b1, d1, b2, d2, aligns] = VERSIONS[ver];
+        const totalData = b1 * d1 + b2 * d2;
+        const bits = [];
+        const pushBits = (val, len) => {
+          for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+        };
+
+        // Mode 0100 (Byte)
+        pushBits(0b0100, 4);
+        const countBits = ver < 10 ? 8 : 16;
+        const clipped = bytes.slice(0, totalData - (ver < 10 ? 2 : 3));
+        pushBits(clipped.length, countBits);
+        for (const b of clipped) pushBits(b, 8);
+        // Terminator
+        const maxBits = totalData * 8;
+        for (let i = 0; i < 4 && bits.length < maxBits; i++) bits.push(0);
+        while (bits.length % 8 !== 0) bits.push(0);
+
+        const dataCW = [];
+        for (let i = 0; i < bits.length; i += 8) {
+          let v = 0;
+          for (let j = 0; j < 8; j++) v = (v << 1) | bits[i + j];
+          dataCW.push(v);
+        }
+        const padBytes = [0xec, 0x11];
+        let pi = 0;
+        while (dataCW.length < totalData) {
+          dataCW.push(padBytes[pi % 2]);
+          pi++;
+        }
+
+        // Split blocks & compute RS
+        const dataBlocks = [];
+        const ecBlocks = [];
+        let offset = 0;
+        for (let i = 0; i < b1; i++) {
+          const blk = new Uint8Array(dataCW.slice(offset, offset + d1));
+          offset += d1;
+          dataBlocks.push(blk);
+          ecBlocks.push(rsEncode(blk, ecPerBlock));
+        }
+        for (let i = 0; i < b2; i++) {
+          const blk = new Uint8Array(dataCW.slice(offset, offset + d2));
+          offset += d2;
+          dataBlocks.push(blk);
+          ecBlocks.push(rsEncode(blk, ecPerBlock));
+        }
+
+        // Interleave
+        const finalCW = [];
+        const maxD = Math.max(d1, d2);
+        for (let i = 0; i < maxD; i++) {
+          for (const blk of dataBlocks) if (i < blk.length) finalCW.push(blk[i]);
+        }
+        for (let i = 0; i < ecPerBlock; i++) {
+          for (const blk of ecBlocks) finalCW.push(blk[i]);
+        }
+
+        const size = ver * 4 + 17;
+        const grid = Array.from({ length: size }, () => new Int8Array(size).fill(-1));
+        const isFunc = Array.from({ length: size }, () => new Uint8Array(size));
+
+        const setMod = (r, c, val, fn = true) => {
+          if (r >= 0 && r < size && c >= 0 && c < size) {
+            grid[r][c] = val ? 1 : 0;
+            if (fn) isFunc[r][c] = 1;
+          }
+        };
+
+        // Finder patterns
+        const drawFinder = (tr, tc) => {
+          for (let r = -1; r <= 7; r++) {
+            for (let c = -1; c <= 7; c++) {
+              const rr = tr + r, cc = tc + c;
+              if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+              const dark = (r >= 0 && r <= 6 && (c === 0 || c === 6)) ||
+                           (c >= 0 && c <= 6 && (r === 0 || r === 6)) ||
+                           (r >= 2 && r <= 4 && c >= 2 && c <= 4);
+              setMod(rr, cc, dark, true);
+            }
+          }
+        };
+        drawFinder(0, 0);
+        drawFinder(0, size - 7);
+        drawFinder(size - 7, 0);
+
+        // Alignment patterns
+        for (const r of aligns) {
+          for (const c of aligns) {
+            if (isFunc[r][c]) continue;
+            for (let dr = -2; dr <= 2; dr++) {
+              for (let dc = -2; dc <= 2; dc++) {
+                const dark = Math.max(Math.abs(dr), Math.abs(dc)) !== 1;
+                setMod(r + dr, c + dc, dark, true);
+              }
+            }
+          }
+        }
+
+        // Timing patterns
+        for (let i = 8; i < size - 8; i++) {
+          if (!isFunc[6][i]) setMod(6, i, i % 2 === 0, true);
+          if (!isFunc[i][6]) setMod(i, 6, i % 2 === 0, true);
+        }
+
+        // Dark module & reserve format info
+        setMod(4 * ver + 9, 8, 1, true);
+        for (let i = 0; i <= 8; i++) {
+          if (!isFunc[8][i]) isFunc[8][i] = 1;
+          if (!isFunc[i][8]) isFunc[i][8] = 1;
+        }
+        for (let i = size - 8; i < size; i++) {
+          if (!isFunc[8][i]) isFunc[8][i] = 1;
+          if (!isFunc[i][8]) isFunc[i][8] = 1;
+        }
+
+        // Reserve version info for ver >= 7
+        if (ver >= 7) {
+          let rem = ver;
+          for (let i = 0; i < 12; i++) rem = (rem << 1) ^ ((rem >> 11) * 0x1f25);
+          const vBits = (ver << 12) | rem;
+          for (let i = 0; i < 18; i++) {
+            const bit = (vBits >> i) & 1;
+            const r = Math.floor(i / 3);
+            const c = size - 11 + (i % 3);
+            setMod(r, c, bit, true);
+            setMod(c, r, bit, true);
+          }
+        }
+
+        // Place data bits with mask 0: (r + c) % 2 === 0
+        const dataBits = [];
+        for (const cw of finalCW) {
+          for (let i = 7; i >= 0; i--) dataBits.push((cw >> i) & 1);
+        }
+        let bitIdx = 0;
+        let upward = true;
+        for (let col = size - 1; col >= 1; col -= 2) {
+          if (col === 6) col--;
+          for (let step = 0; step < size; step++) {
+            const row = upward ? size - 1 - step : step;
+            for (let dc = 0; dc < 2; dc++) {
+              const c = col - dc;
+              if (!isFunc[row][c]) {
+                const raw = bitIdx < dataBits.length ? dataBits[bitIdx++] : 0;
+                const masked = ((row + c) % 2 === 0) ? (raw ^ 1) : raw;
+                grid[row][c] = masked;
+              }
+            }
+          }
+          upward = !upward;
+        }
+
+        // Format info for EC Level M (00) + Mask 0 (000) -> 5-bit data = 00000
+        // Precomputed BCH(15,5) XOR 0x5412 for (EC=M, Mask=0) = 0x5412
+        const fmtBits = 0x5412;
+        for (let i = 0; i <= 5; i++) setMod(8, i, (fmtBits >> (14 - i)) & 1, true);
+        setMod(8, 7, (fmtBits >> 8) & 1, true);
+        setMod(8, 8, (fmtBits >> 7) & 1, true);
+        setMod(7, 8, (fmtBits >> 6) & 1, true);
+        for (let i = 9; i < 15; i++) setMod(14 - i, 8, (fmtBits >> (14 - i)) & 1, true);
+
+        for (let i = 0; i < 8; i++) setMod(size - 1 - i, 8, (fmtBits >> (14 - i)) & 1, true);
+        for (let i = 8; i < 15; i++) setMod(8, size - 15 + i, (fmtBits >> (14 - i)) & 1, true);
+
+        return grid;
+      }
+
+      function renderToCanvas(canvas, text, fg = '#1F1D1A', bg = '#FFFFFF') {
+        if (!canvas) return;
+        const grid = encodeText(text || 'https://example.com');
+        const size = grid.length;
+        const quiet = 4;
+        const total = size + quiet * 2;
+        const ctx = canvas.getContext('2d');
+        const w = canvas.width;
+        const scale = Math.floor(w / total) || 4;
+        const actual = scale * total;
+        const offset = Math.floor((w - actual) / 2);
+
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, w, w);
+        ctx.fillStyle = fg;
+        for (let r = 0; r < size; r++) {
+          for (let c = 0; c < size; c++) {
+            if (grid[r][c] === 1) {
+              ctx.fillRect(offset + (c + quiet) * scale, offset + (r + quiet) * scale, scale, scale);
+            }
+          }
+        }
+      }
+
+      return { renderToCanvas, encodeText };
+    })();
+
+    /* =========================================================================
+       2. BILINGUAL I18N DICTIONARY (ENGLISH & NATURAL NEPALI)
+    ========================================================================= */
+    const I18N = {
+      en: {
+        nav_home: 'Home',
+        nav_projects: 'Projects',
+        nav_about: 'About',
+        nav_contact: 'Contact',
+        nav_admin: 'Admin',
+        hero_eyebrow: 'Nepal Interior Architecture & Site Execution',
+        hero_exp_badge: 'Approx. 8 Years Experience',
+        hero_btn_projects: 'View My Projects',
+        hero_btn_contact: 'Contact Me',
+        hero_placeholder_title: 'Hero Project Photograph Placeholder',
+        hero_placeholder_sub: 'Upload your real signature project photo in the Admin Dashboard. Original aspect ratio is always preserved.',
+        profile_placeholder_label: 'Profile Photo',
+        profile_placeholder_sub: 'Upload in Admin',
+        default_full_name: 'Your Full Name',
+        default_title: 'Interior Designer | Site Manager | Graphic Designer',
+        default_intro: 'Dedicated to thoughtful spatial design, disciplined on-site execution, and refined visual communication across residential, commercial, and showroom projects in Nepal.',
+        section_featured_eyebrow: 'Selected Works',
+        section_featured_title: 'Project Portfolio',
+        section_featured_sub: 'Browse completed spaces, ongoing transformations, and design studies by category.',
+        filter_all: 'All Projects',
+        empty_projects_title: 'No Real Projects Uploaded Yet',
+        empty_projects_desc: 'To keep your portfolio 100% authentic, no fabricated sample projects are shown. Open the Admin Dashboard to upload your real photographs and project details.',
+        empty_cat_title: 'No Projects in This Category Yet',
+        empty_cat_desc: 'Projects assigned to this category will appear here once uploaded via the Admin Dashboard.',
+        btn_open_admin: 'Open Admin Dashboard',
+        btn_view_project: 'View Project',
+        btn_back_projects: 'Back to All Projects',
+        btn_share_project: 'Share Project',
+        btn_copy_link: 'Copy Link',
+        btn_fullscreen: 'Full Screen',
+        btn_reset: 'Reset',
+        btn_download_qr: 'Download PNG',
+        btn_share_device: 'Share via Device / Social',
+        btn_cancel: 'Cancel',
+        btn_confirm_delete: 'Delete',
+        label_location: 'Project Location',
+        label_duration: 'Project Duration',
+        label_completion: 'Completion Date',
+        label_role: 'My Role',
+        label_description: 'Project Description',
+        label_responsibilities: 'My Responsibilities',
+        label_materials: 'Materials Used',
+        label_challenges: 'Challenges & Solutions',
+        label_gallery: 'Project Photo Gallery',
+        label_not_specified: 'Not specified yet',
+        gallery_swipe_hint: 'Swipe on mobile or use arrow keys. Click photo for full-screen & zoom.',
+        about_eyebrow: 'Profile & Practice',
+        about_title: 'About Me',
+        about_background: 'Professional Background',
+        about_philosophy: 'Design Philosophy',
+        about_site_mgmt: 'Site Management Experience',
+        about_skills: 'Core Skills & Expertise',
+        about_experience: 'Work Experience',
+        about_edit_hint: 'All personal details, experience, and photographs can be edited anytime from the Admin Dashboard.',
+        contact_eyebrow: 'Start a Conversation',
+        contact_title: 'Contact Me',
+        contact_sub: 'Available for residential interiors, commercial spaces, showrooms, graphic design, and end-to-end site management across Nepal.',
+        contact_phone: 'Phone Number',
+        contact_whatsapp: 'WhatsApp Number',
+        contact_email: 'Email Address',
+        contact_office: 'Office Location',
+        contact_not_set: 'Not configured yet — update in Admin Dashboard',
+        btn_call_now: 'Call Now',
+        btn_whatsapp_me: 'WhatsApp Me',
+        btn_email_me: 'Email Me',
+        btn_find_location: 'Find My Location',
+        btn_follow_instagram: 'Follow on Instagram',
+        btn_follow_facebook: 'Follow on Facebook',
+        btn_linkedin: 'Connect on LinkedIn',
+        footer_tagline: 'Crafting timeless residential, commercial, and showroom spaces across Nepal.',
+        footer_navigation: 'Navigation',
+        footer_share_title: 'Share Portfolio',
+        btn_qr_card: 'QR & Business Card',
+        footer_photo_note: 'All project photographs are original works uploaded by the portfolio owner.',
+        qr_modal_eyebrow: 'Business Card & Sharing',
+        qr_modal_title: 'Scan or Share Portfolio',
+        qr_scan_hint: 'Scannable on iPhone & Android camera apps',
+        admin_eyebrow: 'Portfolio Management',
+        admin_title: 'Admin Dashboard',
+        admin_login_title: 'Secure Admin Sign In',
+        admin_setup_title: 'First-Time Admin Passcode Setup',
+        admin_setup_desc: 'Create a private admin passcode for local persistence, or connect Firebase Authentication below for cloud login.',
+        admin_logout: 'Sign Out',
+        tab_projects: 'Projects',
+        tab_categories: 'Categories',
+        tab_profile: 'Profile & About',
+        tab_contact: 'Contact & Social',
+        tab_qr: 'QR & Business Card',
+        tab_firebase: 'Firebase & Backup',
+        toast_copied: 'Link copied to clipboard',
+        toast_saved: 'Changes saved persistently',
+        toast_deleted: 'Project deleted',
+        toast_contact_missing: 'Please add this contact detail in the Admin Dashboard first.',
+        img_of: (i, n) => `${i} of ${n}`,
+        angle_labels: {
+          front: 'Front View',
+          left: 'Left Angle',
+          right: 'Right Angle',
+          interior: 'Interior View',
+          closeup: 'Close-Up Detail',
+          before: 'Before',
+          after: 'After',
+          general: 'Project View',
+        },
+      },
+      ne: {
+        nav_home: 'गृहपृष्ठ',
+        nav_projects: 'परियोजनाहरू',
+        nav_about: 'परिचय',
+        nav_contact: 'सम्पर्क',
+        nav_admin: 'प्रशासन',
+        hero_eyebrow: 'नेपाल इन्टेरियर आर्किटेक्चर र साइट व्यवस्थापन',
+        hero_exp_badge: 'करिब ८ वर्षको अनुभव',
+        hero_btn_projects: 'मेरा परियोजनाहरू हेर्नुहोस्',
+        hero_btn_contact: 'सम्पर्क गर्नुहोस्',
+        hero_placeholder_title: 'मुख्य परियोजना तस्बिर स्थान',
+        hero_placeholder_sub: 'प्रशासन ड्यासबोर्डबाट आफ्नो वास्तविक परियोजनाको तस्बिर अपलोड गर्नुहोस्। तस्बिरको वास्तविक अनुपात सधैं सुरक्षित रहनेछ।',
+        profile_placeholder_label: 'प्रोफाइल तस्बिर',
+        profile_placeholder_sub: 'प्रशासनबाट अपलोड',
+        default_full_name: 'तपाईंको पूरा नाम',
+        default_title: 'इन्टेरियर डिजाइनर | साइट म्यानेजर | ग्राफिक डिजाइनर',
+        default_intro: 'नेपालभर आवासीय, व्यावसायिक तथा शोरुम परियोजनाहरूमा उत्कृष्ट स्थान डिजाइन, अनुशासित साइट व्यवस्थापन र सृजनात्मक ग्राफिक डिजाइनमा समर्पित।',
+        section_featured_eyebrow: 'चयनित कार्यहरू',
+        section_featured_title: 'परियोजना पोर्टफोलियो',
+        section_featured_sub: 'श्रेणी अनुसार सम्पन्न स्थानहरू, डिजाइन कार्यहरू र साइट रूपान्तरणहरू हेर्नुहोस्।',
+        filter_all: 'सबै परियोजनाहरू',
+        empty_projects_title: 'हालसम्म कुनै वास्तविक परियोजना अपलोड गरिएको छैन',
+        empty_projects_desc: 'तपाईंको पोर्टफोलियो पूर्ण रूपमा वास्तविक राख्न कुनै काल्पनिक नमुना परियोजना राखिएको छैन। प्रशासन ड्यासबोर्डबाट आफ्ना वास्तविक तस्बिर र विवरणहरू थप्नुहोस्।',
+        empty_cat_title: 'यस श्रेणीमा हाल कुनै परियोजना छैन',
+        empty_cat_desc: 'प्रशासन ड्यासबोर्डबाट यस श्रेणीमा परियोजना थपिएपछि यहाँ देखिनेछ।',
+        btn_open_admin: 'प्रशासन ड्यासबोर्ड खोल्नुहोस्',
+        btn_view_project: 'परियोजना हेर्नुहोस्',
+        btn_back_projects: 'सबै परियोजनामा फर्कनुहोस्',
+        btn_share_project: 'परियोजना सेयर गर्नुहोस्',
+        btn_copy_link: 'लिङ्क कपी गर्नुहोस्',
+        btn_fullscreen: 'पूर्ण स्क्रिन',
+        btn_reset: 'रिसेट',
+        btn_download_qr: 'PNG डाउनलोड',
+        btn_share_device: 'डिभाइस / सामाजिक सञ्जालमा सेयर',
+        btn_cancel: 'रद्द गर्नुहोस्',
+        btn_confirm_delete: 'हटाउनुहोस्',
+        label_location: 'परियोजना स्थान',
+        label_duration: 'परियोजना अवधि',
+        label_completion: 'सम्पन्न मिति',
+        label_role: 'मेरो भूमिका',
+        label_description: 'परियोजना विवरण',
+        label_responsibilities: 'मेरा जिम्मेवारीहरू',
+        label_materials: 'प्रयोग गरिएका सामग्रीहरू',
+        label_challenges: 'चुनौती र समाधानहरू',
+        label_gallery: 'परियोजना तस्बिर ग्यालरी',
+        label_not_specified: 'विवरण राखिएको छैन',
+        gallery_swipe_hint: 'मोबाइलमा स्वाइप गर्नुहोस् वा एरो कुञ्जी प्रयोग गर्नुहोस्। पूर्ण स्क्रिन र जुमका लागि तस्बिरमा क्लिक गर्नुहोस्।',
+        about_eyebrow: 'परिचय र अभ्यास',
+        about_title: 'मेरो बारेमा',
+        about_background: 'व्यावसायिक पृष्ठभूमि',
+        about_philosophy: 'डिजाइन दर्शन',
+        about_site_mgmt: 'साइट व्यवस्थापन अनुभव',
+        about_skills: 'मुख्य सीप र दक्षता',
+        about_experience: 'कार्य अनुभव',
+        about_edit_hint: 'सबै व्यक्तिगत विवरण, अनुभव र तस्बिरहरू प्रशासन ड्यासबोर्डबाट जहिले पनि सम्पादन गर्न सकिन्छ।',
+        contact_eyebrow: 'सम्पर्कमा रहनुहोस्',
+        contact_title: 'सम्पर्क गर्नुहोस्',
+        contact_sub: 'नेपालभर आवासीय इन्टेरियर, व्यावसायिक स्थान, शोरुम, ग्राफिक डिजाइन र पूर्ण साइट व्यवस्थापन सेवाका लागि उपलब्ध।',
+        contact_phone: 'फोन नम्बर',
+        contact_whatsapp: 'ह्वाट्सएप नम्बर',
+        contact_email: 'इमेल ठेगाना',
+        contact_office: 'कार्यालय स्थान',
+        contact_not_set: 'हाल सेट गरिएको छैन — प्रशासन ड्यासबोर्डबाट अद्यावधिक गर्नुहोस्',
+        btn_call_now: 'अहिले कल गर्नुहोस्',
+        btn_whatsapp_me: 'ह्वाट्सएप गर्नुहोस्',
+        btn_email_me: 'इमेल पठाउनुहोस्',
+        btn_find_location: 'मेरो स्थान हेर्नुहोस्',
+        btn_follow_instagram: 'इन्स्टाग्राममा फलो गर्नुहोस्',
+        btn_follow_facebook: 'फेसबुकमा फलो गर्नुहोस्',
+        btn_linkedin: 'लिङ्क्डइनमा जोडिनुहोस्',
+        footer_tagline: 'नेपालभर उत्कृष्ट आवासीय, व्यावसायिक तथा शोरुम स्थानहरूको निर्माण।',
+        footer_navigation: 'नेभिगेसन',
+        footer_share_title: 'पोर्टफोलियो सेयर गर्नुहोस्',
+        btn_qr_card: 'QR र बिजनेस कार्ड',
+        footer_photo_note: 'सबै परियोजना तस्बिरहरू पोर्टफोलियो धनीद्वारा अपलोड गरिएका वास्तविक कार्यहरू हुन्।',
+        qr_modal_eyebrow: 'बिजनेस कार्ड र सेयरिङ',
+        qr_modal_title: 'स्क्यान वा सेयर गर्नुहोस्',
+        qr_scan_hint: 'आईफोन र एन्ड्रोइड क्यामेराबाट सिधै स्क्यान गर्न सकिने',
+        admin_eyebrow: 'पोर्टफोलियो व्यवस्थापन',
+        admin_title: 'प्रशासन ड्यासबोर्ड',
+        admin_login_title: 'सुरक्षित प्रशासन लगइन',
+        admin_setup_title: 'प्रथम पटक प्रशासन पासकोड सेटअप',
+        admin_setup_desc: 'स्थानीय सुरक्षाका लागि आफ्नो निजी पासकोड बनाउनुहोस्, वा क्लाउड लगइनको लागि Firebase Authentication जडान गर्नुहोस्।',
+        admin_logout: 'लगआउट',
+        tab_projects: 'परियोजनाहरू',
+        tab_categories: 'श्रेणीहरू',
+        tab_profile: 'प्रोफाइल र परिचय',
+        tab_contact: 'सम्पर्क र सामाजिक सञ्जाल',
+        tab_qr: 'QR र बिजनेस कार्ड',
+        tab_firebase: 'Firebase र ब्याकअप',
+        toast_copied: 'लिङ्क क्लिपबोर्डमा कपी भयो',
+        toast_saved: 'परिवर्तनहरू सुरक्षित भए',
+        toast_deleted: 'परियोजना हटाइयो',
+        toast_contact_missing: 'कृपया पहिले प्रशासन ड्यासबोर्डमा यो सम्पर्क विवरण थप्नुहोस्।',
+        img_of: (i, n) => `${toNepaliDigits(n)} मध्ये ${toNepaliDigits(i)}`,
+        angle_labels: {
+          front: 'अगाडिको दृश्य',
+          left: 'बायाँ कोण',
+          right: 'दायाँ कोण',
+          interior: 'भित्री दृश्य',
+          closeup: 'नजिकको विवरण',
+          before: 'पहिले',
+          after: 'पछि',
+          general: 'परियोजना दृश्य',
+        },
+      },
+    };
+
+    function toNepaliDigits(num) {
+      const map = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+      return String(num).replace(/\d/g, (d) => map[Number(d)]);
+    }
+
+    function t(key) {
+      return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+    }
+
+    /* =========================================================================
+       3. DEFAULT SCHEMA (ZERO INVENTED PROJECTS OR CONTACT INFO)
+    ========================================================================= */
+    const DEFAULT_CATEGORIES = [
+      { id: 'showroom-design', en: 'Showroom Design', ne: 'शोरुम डिजाइन', builtIn: true },
+      { id: 'kitchen-design', en: 'Kitchen Design', ne: 'किचन डिजाइन', builtIn: true },
+      { id: 'residential-interior', en: 'Residential Interior Design', ne: 'आवासीय इन्टेरियर डिजाइन', builtIn: true },
+      { id: 'commercial-interior', en: 'Commercial Interior Design', ne: 'व्यावसायिक इन्टेरियर डिजाइन', builtIn: true },
+      { id: 'graphic-design', en: 'Graphic Design', ne: 'ग्राफिक डिजाइन', builtIn: true },
+      { id: 'site-management', en: 'Site Management', ne: 'साइट व्यवस्थापन', builtIn: true },
+      { id: 'completed-projects', en: 'Completed Projects', ne: 'सम्पन्न परियोजनाहरू', builtIn: true },
+      { id: 'before-after', en: 'Before & After Projects', ne: 'पहिले र पछि परियोजनाहरू', builtIn: true },
+    ];
+
+    const DEFAULT_DATA = {
+      profile: {
+        fullName: '',
+        fullNameNe: '',
+        title: 'Interior Designer | Site Manager | Graphic Designer',
+        titleNe: 'इन्टेरियर डिजाइनर | साइट म्यानेजर | ग्राफिक डिजाइनर',
+        experienceYears: 'Approx. 8 Years',
+        experienceYearsNe: 'करिब ८ वर्ष',
+        shortIntro: '',
+        shortIntroNe: '',
+        profilePhoto: '',
+        heroPhoto: '',
+        background: '',
+        designPhilosophy: '',
+        siteManagementExp: '',
+        skills: [
+          'Spatial Planning & Interior Architecture',
+          'Showroom & Retail Design',
+          'Modular & Custom Kitchen Design',
+          'On-Site Supervision & Turnkey Execution',
+          'Material Selection & Vendor Coordination',
+          'Graphic Design & Brand Visual Identity',
+        ],
+        workExperience: [
+          {
+            role: 'Interior Designer, Site Manager & Graphic Designer',
+            organization: 'Independent Practice / Studio — Nepal',
+            period: 'Approx. 8 Years (Editable in Admin)',
+            summary: 'End-to-end concept design, working drawings, material procurement, site supervision, and visual branding. Edit this entry in the Admin Dashboard with your exact career history.',
+          },
+        ],
+      },
+      contact: {
+        phone: '',
+        whatsapp: '',
+        email: '',
+        officeLocation: '',
+        googleMapsUrl: '',
+        facebookUrl: '',
+        instagramUrl: '',
+        linkedinUrl: '',
+        publicBaseUrl: '',
+      },
+      categories: DEFAULT_CATEGORIES.map((c) => ({ ...c })),
+      projects: [], // Strictly empty until owner uploads real projects
+    };
+
+    /* =========================================================================
+       4. PERSISTENCE ENGINE: INDEXEDDB + LOCALSTORAGE + FIREBASE ADAPTER
+    ========================================================================= */
+    const DB_NAME = 'NepalInteriorPortfolioDB';
+    const DB_VERSION = 1;
+    const STORE_KEY = 'portfolio_state_v1';
+
+    function safeLSGet(key) {
+      try { return localStorage.getItem(key); } catch { return null; }
+    }
+    function safeLSSet(key, val) {
+      try { localStorage.setItem(key, val); } catch { /* ignore */ }
+    }
+    function safeLSRemove(key) {
+      try { localStorage.removeItem(key); } catch { /* ignore */ }
+    }
+
+    const LocalDB = {
+      dbPromise: null,
+      open() {
+        if (this.dbPromise) return this.dbPromise;
+        this.dbPromise = new Promise((resolve) => {
+          try {
+            if (!window.indexedDB) return resolve(null);
+            const req = indexedDB.open(DB_NAME, DB_VERSION);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains('kv')) db.createObjectStore('kv');
+            };
+            req.onsuccess = () => resolve(req.result);
+            req.onerror = () => resolve(null);
+          } catch {
+            resolve(null);
+          }
+        });
+        return this.dbPromise;
+      },
+      async load() {
+        const db = await this.open();
+        if (db) {
+          const val = await new Promise((resolve) => {
+            try {
+              const tx = db.transaction('kv', 'readonly');
+              const req = tx.objectStore('kv').get(STORE_KEY);
+              req.onsuccess = () => resolve(req.result || null);
+              req.onerror = () => resolve(null);
+            } catch { resolve(null); }
+          });
+          if (val) return val;
+        }
+        const ls = safeLSGet(STORE_KEY);
+        if (ls) {
+          try { return JSON.parse(ls); } catch { return null; }
+        }
+        return null;
+      },
+      async save(data) {
+        const db = await this.open();
+        if (db) {
+          await new Promise((resolve) => {
+            try {
+              const tx = db.transaction('kv', 'readwrite');
+              tx.objectStore('kv').put(data, STORE_KEY);
+              tx.oncomplete = () => resolve(true);
+              tx.onerror = () => resolve(false);
+            } catch { resolve(false); }
+          });
+        }
+        try {
+          const light = JSON.stringify(data);
+          if (light.length < 4000000) safeLSSet(STORE_KEY, light);
+        } catch { /* IndexedDB holds large images */ }
+      },
+    };
+
+    // Firebase Dynamic Adapter (zero hardcoded keys; loads only when user configures Firebase)
+    const FirebaseAdapter = {
+      enabled: false,
+      app: null,
+      auth: null,
+      db: null,
+      storage: null,
+      mods: null,
+      user: null,
+
+      getSavedConfig() {
+        if (window.__FIREBASE_CONFIG__) return window.__FIREBASE_CONFIG__;
+        const raw = safeLSGet('portfolio_firebase_config');
+        if (!raw) return null;
+        try { return JSON.parse(raw); } catch { return null; }
+      },
+
+      async init(config) {
+        if (!config || !config.apiKey || !config.projectId) return { ok: false, error: 'Missing required Firebase fields (apiKey, projectId).' };
+        try {
+          const [appMod, authMod, fsMod, stMod] = await Promise.all([
+            import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),
+            import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),
+            import('https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js'),
+            import('https://www.gstatic.com/firebasejs/10.14.1/firebase-storage.js'),
+          ]);
+          this.mods = { appMod, authMod, fsMod, stMod };
+          const apps = appMod.getApps();
+          this.app = apps.length ? apps[0] : appMod.initializeApp(config);
+          this.auth = authMod.getAuth(this.app);
+          this.db = fsMod.getFirestore(this.app);
+          this.storage = stMod.getStorage(this.app);
+          this.enabled = true;
+
+          authMod.onAuthStateChanged(this.auth, (u) => {
+            this.user = u;
+            if (u) {
+              state.isAdminAuthenticated = true;
+              if (getCurrentRoute().page === 'admin') renderApp();
+            }
+          });
+          return { ok: true };
+        } catch (err) {
+          this.enabled = false;
+          return { ok: false, error: err && err.message ? err.message : 'Firebase connection failed.' };
+        }
+      },
+
+      async signIn(email, password) {
+        if (!this.enabled) return { ok: false, error: 'Firebase not connected.' };
+        try {
+          const cred = await this.mods.authMod.signInWithEmailAndPassword(this.auth, email, password);
+          this.user = cred.user;
+          return { ok: true, user: cred.user };
+        } catch (err) {
+          return { ok: false, error: err.message || 'Authentication failed.' };
+        }
+      },
+
+      async signOut() {
+        if (this.enabled && this.auth) {
+          try { await this.mods.authMod.signOut(this.auth); } catch { /* ignore */ }
+        }
+        this.user = null;
+      },
+
+      async uploadImageFile(file, pathPrefix) {
+        if (!this.enabled || !this.storage) return null;
+        try {
+          const safeName = `${Date.now()}_${file.name.replace(/[^a-zA-Z0-9._-]/g, '_')}`;
+          const storageRef = this.mods.stMod.ref(this.storage, `${pathPrefix}/${safeName}`);
+          await this.mods.stMod.uploadBytes(storageRef, file);
+          return await this.mods.stMod.getDownloadURL(storageRef);
+        } catch {
+          return null;
+        }
+      },
+
+      async syncSave(data) {
+        if (!this.enabled || !this.db || !this.user) return false;
+        try {
+          const docRef = this.mods.fsMod.doc(this.db, 'portfolio', 'main');
+          await this.mods.fsMod.setDoc(docRef, {
+            profile: data.profile,
+            contact: data.contact,
+            categories: data.categories,
+            updatedAt: new Date().toISOString(),
+          });
+          // Save each project in subcollection/collection
+          for (const p of data.projects) {
+            const pRef = this.mods.fsMod.doc(this.db, 'projects', p.id);
+            await this.mods.fsMod.setDoc(pRef, p);
+          }
+          return true;
+        } catch {
+          return false;
+        }
+      },
+
+      async syncLoad() {
+        if (!this.enabled || !this.db) return null;
+        try {
+          const docSnap = await this.mods.fsMod.getDoc(this.mods.fsMod.doc(this.db, 'portfolio', 'main'));
+          const projSnap = await this.mods.fsMod.getDocs(this.mods.fsMod.collection(this.db, 'projects'));
+          const projects = [];
+          projSnap.forEach((d) => projects.push(d.data()));
+          if (!docSnap.exists() && projects.length === 0) return null;
+          const main = docSnap.exists() ? docSnap.data() : {};
+          return {
+            profile: { ...DEFAULT_DATA.profile, ...(main.profile || {}) },
+            contact: { ...DEFAULT_DATA.contact, ...(main.contact || {}) },
+            categories: main.categories && main.categories.length ? main.categories : DEFAULT_DATA.categories,
+            projects: projects.sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || '')),
+          };
+        } catch {
+          return null;
+        }
+      },
+
+      async deleteProjectRemote(projectId) {
+        if (!this.enabled || !this.db || !this.user) return;
+        try {
+          await this.mods.fsMod.deleteDoc(this.mods.fsMod.doc(this.db, 'projects', projectId));
+        } catch { /* ignore */ }
+      },
+    };
+
+    /* =========================================================================
+       5. APPLICATION STATE & HELPERS
+    ========================================================================= */
+    const state = {
+      lang: safeLSGet('portfolio_lang') === 'ne' ? 'ne' : 'en',
+      data: JSON.parse(JSON.stringify(DEFAULT_DATA)),
+      selectedCategory: 'all',
+      isAdminAuthenticated: safeLSGet('portfolio_admin_session') === '1',
+      adminTab: 'projects',
+      editingProjectId: null,
+      draftPhotos: [], // [{ id, url, caption, angle, isCover }]
+      activeGalleryIndex: 0,
+      lightboxOpen: false,
+      lightboxZoom: 1,
+      lightboxPanX: 0,
+      lightboxPanY: 0,
+      confirmCallback: null,
+    };
+
+    async function hashString(str) {
+      try {
+        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+        return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
+      } catch {
+        // Fallback deterministic hash if crypto.subtle unavailable in non-secure context
+        let h = 5381;
+        for (let i = 0; i < str.length; i++) h = ((h << 5) + h) + str.charCodeAt(i);
+        return 'h_' + (h >>> 0).toString(16);
+      }
+    }
+
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function slugify(str) {
+      return String(str || 'project')
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '') || ('project-' + Date.now());
+    }
+
+    function getCategoryLabel(catId) {
+      const cat = state.data.categories.find((c) => c.id === catId);
+      if (!cat) return catId;
+      return state.lang === 'ne' ? (cat.ne || cat.en) : cat.en;
+    }
+
+    function getDisplayName() {
+      const p = state.data.profile;
+      if (state.lang === 'ne') return p.fullNameNe || p.fullName || t('default_full_name');
+      return p.fullName || t('default_full_name');
+    }
+
+    function getDisplayTitle() {
+      const p = state.data.profile;
+      if (state.lang === 'ne') return p.titleNe || p.title || t('default_title');
+      return p.title || t('default_title');
+    }
+
+    function getDisplayIntro() {
+      const p = state.data.profile;
+      if (state.lang === 'ne') return p.shortIntroNe || p.shortIntro || t('default_intro');
+      return p.shortIntro || t('default_intro');
+    }
+
+    function getDisplayExperience() {
+      const p = state.data.profile;
+      if (state.lang === 'ne') return p.experienceYearsNe || p.experienceYears || t('hero_exp_badge');
+      return p.experienceYears || t('hero_exp_badge');
+    }
+
+    function getShareableUrl(hashPath) {
+      const configured = (state.data.contact.publicBaseUrl || '').trim().replace(/\/+$/, '');
+      if (configured) return `${configured}/${hashPath}`;
+      const loc = window.location.href.split('#')[0];
+      return `${loc}${hashPath}`;
+    }
+
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const colors = type === 'error'
+        ? 'bg-red-900 text-ivory border-red-700'
+        : 'bg-charcoal text-ivory border-gold/50';
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl border shadow-lg text-xs sm:text-sm font-medium flex items-center gap-2.5 fade-in ${colors}`;
+      el.innerHTML = `<span class="w-2 h-2 rounded-full ${type === 'error' ? 'bg-red-300' : 'bg-goldlight'}"></span><span>${escapeHtml(message)}</span>`;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.25s';
+        setTimeout(() => el.remove(), 260);
+      }, 3000);
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(t('toast_copied')))
+          .catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(t('toast_copied'));
+      } catch {
+        showToast('Could not copy link', 'error');
+      }
+      ta.remove();
+    }
+
+    function openConfirmModal(title, message, onConfirm) {
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-message').textContent = message;
+      state.confirmCallback = onConfirm;
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeConfirmModal() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+      state.confirmCallback = null;
+    }
+
+    async function persistData() {
+      await LocalDB.save(state.data);
+      if (FirebaseAdapter.enabled && FirebaseAdapter.user) {
+        await FirebaseAdapter.syncSave(state.data);
+      }
+      updateChrome();
+    }
+
+    function fileToDataURL(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function processUploadedImage(file, storagePath) {
+      if (FirebaseAdapter.enabled && FirebaseAdapter.user) {
+        const remoteUrl = await FirebaseAdapter.uploadImageFile(file, storagePath);
+        if (remoteUrl) return remoteUrl;
+      }
+      return await fileToDataURL(file);
+    }
+
+    /* =========================================================================
+       6. ROUTING & SEO METADATA
+    ========================================================================= */
+    function getCurrentRoute() {
+      const raw = (window.location.hash || '#/').replace(/^#\/?/, '');
+      const parts = raw.split('/').filter(Boolean);
+      if (parts.length === 0) return { page: 'home' };
+      if (parts[0] === 'projects') return { page: 'projects' };
+      if (parts[0] === 'project' && parts[1]) return { page: 'project', slug: decodeURIComponent(parts[1]) };
+      if (parts[0] === 'about') return { page: 'about' };
+      if (parts[0] === 'contact') return { page: 'contact' };
+      if (parts[0] === 'admin') return { page: 'admin' };
+      return { page: 'home' };
+    }
+
+    function updateSEO(route) {
+      const name = getDisplayName();
+      const descMeta = document.querySelector('meta[name="description"]');
+      if (route.page === 'project') {
+        const proj = state.data.projects.find((p) => p.slug === route.slug || p.id === route.slug);
+        if (proj) {
+          document.title = `${proj.name} — ${name} | Interior Design Portfolio`;
+          if (descMeta) descMeta.setAttribute('content', proj.description || `${proj.name} in ${proj.location || 'Nepal'}`);
+          return;
+        }
+      }
+      document.title = `${name} — ${getDisplayTitle()}`;
+      if (descMeta) descMeta.setAttribute('content', getDisplayIntro());
+    }
+
+    /* =========================================================================
+       7. HEADER, FOOTER & CHROME UPDATES
+    ========================================================================= */
+    function updateChrome() {
+      const name = getDisplayName();
+      const initials = name
+        .split(/\s+/)
+        .filter(Boolean)
+        .slice(0, 2)
+        .map((w) => w[0].toUpperCase())
+        .join('') || 'ID';
+
+      document.getElementById('brand-monogram').textContent = initials;
+      document.getElementById('brand-name').textContent = name;
+      document.getElementById('brand-sub').textContent = state.lang === 'ne' ? 'नेपाल' : 'Nepal';
+      document.getElementById('footer-brand-name').textContent = name;
+      document.getElementById('footer-title').textContent = getDisplayTitle();
+      document.getElementById('footer-copyright').textContent = `© ${new Date().getFullYear()} ${name} · ${state.lang === 'ne' ? 'नेपाल' : 'Nepal'}`;
+
+      const badge = document.getElementById('footer-storage-badge');
+      badge.textContent = FirebaseAdapter.enabled
+        ? (state.lang === 'ne' ? 'क्लाउड जडान: Firebase (Firestore + Storage)' : 'Storage Mode: Firebase Cloud (Firestore + Storage)')
+        : (state.lang === 'ne' ? 'स्थानीय भण्डारण: ब्राउजर IndexedDB (Firebase का लागि तयार)' : 'Storage Mode: Persistent Local IndexedDB (Firebase-ready)');
+
+      // Language buttons
+      const enBtn = document.getElementById('lang-en-btn');
+      const neBtn = document.getElementById('lang-ne-btn');
+      enBtn.className = `px-2.5 py-1 rounded-full transition-colors ${state.lang === 'en' ? 'bg-charcoal text-ivory' : 'text-brown hover:text-charcoal'}`;
+      neBtn.className = `px-2.5 py-1 rounded-full transition-colors ${state.lang === 'ne' ? 'bg-charcoal text-ivory' : 'text-brown hover:text-charcoal'}`;
+
+      // Static i18n text
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        const val = t(key);
+        if (typeof val === 'string') el.textContent = val;
+      });
+
+      // Active nav state
+      const route = getCurrentRoute();
+      document.querySelectorAll('.nav-link').forEach((a) => {
+        const target = a.getAttribute('data-nav');
+        const isActive = (route.page === target) || (route.page === 'project' && target === 'projects');
+        a.classList.toggle('text-gold', isActive);
+        a.classList.toggle('border-b-2', isActive);
+        a.classList.toggle('border-gold', isActive);
+      });
+    }
+
+    /* =========================================================================
+       8. VIEW RENDERERS (HOME, PROJECTS, PROJECT DETAIL, ABOUT, CONTACT, ADMIN)
+    ========================================================================= */
+    function renderHomeView() {
+      const p = state.data.profile;
+      const hasHero = Boolean(p.heroPhoto);
+      const hasProfile = Boolean(p.profilePhoto);
+
+      return `
+        <!-- HERO SECTION -->
+        <section class="relative overflow-hidden border-b border-sand bg-ivory fade-in">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+              <!-- Left Editorial Intro -->
+              <div class="lg:col-span-6 space-y-6">
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-beige border border-sand text-xs font-medium text-brown tracking-wide">
+                  <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                  <span>${escapeHtml(t('hero_eyebrow'))}</span>
+                </div>
+
+                <!-- Profile Portrait + Name Lockup -->
+                <div class="flex items-center gap-4 sm:gap-5 pt-1">
+                  ${hasProfile ? `
+                    <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden border-2 border-gold/60 bg-beige shrink-0 shadow-sm">
+                      <img src="${escapeHtml(p.profilePhoto)}" alt="${escapeHtml(getDisplayName())}" class="w-full h-full object-cover" />
+                    </div>
+                  ` : `
+                    <a href="#/admin" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full arch-placeholder border border-dashed border-gold/80 flex flex-col items-center justify-center text-center p-2 shrink-0 hover:border-charcoal transition-colors" title="${escapeHtml(t('profile_placeholder_sub'))}">
+                      <i data-lucide="user" class="w-5 h-5 text-brown/70 mb-0.5"></i>
+                      <span class="text-[9px] leading-tight font-medium text-brown">${escapeHtml(t('profile_placeholder_label'))}</span>
+                    </a>
+                  `}
+                  <div class="min-w-0">
+                    <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal tracking-tight leading-[1.06]">
+                      ${escapeHtml(getDisplayName())}
+                    </h1>
+                    <p class="text-xs sm:text-sm font-medium uppercase tracking-[0.14em] text-gold mt-2">
+                      ${escapeHtml(getDisplayTitle())}
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Experience Highlight -->
+                <div class="inline-flex items-center gap-3 py-2.5 px-4 rounded-xl bg-beige/70 border border-sand/90">
+                  <i data-lucide="award" class="w-5 h-5 text-gold shrink-0"></i>
+                  <span class="text-sm font-medium text-charcoal">${escapeHtml(getDisplayExperience())}</span>
+                  <span class="text-xs text-brown hidden sm:inline">· ${state.lang === 'ne' ? 'नेपाल' : 'Based in Nepal'}</span>
+                </div>
+
+                <!-- Short Professional Introduction -->
+                <p class="text-base sm:text-lg text-brown leading-relaxed max-w-xl">
+                  ${escapeHtml(getDisplayIntro())}
+                </p>
+
+                <!-- Primary CTAs -->
+                <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                  <a href="#/projects" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors shadow-sm">
+                    <span>${escapeHtml(t('hero_btn_projects'))}</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4 text-goldlight"></i>
+                  </a>
+                  <a href="#/contact" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl border border-charcoal/25 bg-ivory hover:bg-beige text-charcoal text-sm font-medium transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4 text-gold"></i>
+                    <span>${escapeHtml(t('hero_btn_contact'))}</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right Hero Project Photograph Stage -->
+              <div class="lg:col-span-6">
+                <div class="rounded-2xl overflow-hidden border border-sand bg-beige/60 shadow-sm">
+                  ${hasHero ? `
+                    <div class="aspect-[4/3] w-full bg-charcoal/5 flex items-center justify-center overflow-hidden">
+                      <img src="${escapeHtml(p.heroPhoto)}" alt="Featured Project" class="w-full h-full object-contain bg-charcoal/95" />
+                    </div>
+                  ` : `
+                    <div class="aspect-[4/3] w-full arch-placeholder arch-corner flex flex-col items-center justify-center text-center p-8">
+                      <div class="w-14 h-14 rounded-full bg-ivory/90 border border-sand flex items-center justify-center mb-4">
+                        <i data-lucide="image-plus" class="w-6 h-6 text-gold"></i>
+                      </div>
+                      <p class="font-editorial text-2xl font-semibold text-charcoal">${escapeHtml(t('hero_placeholder_title'))}</p>
+                      <p class="text-xs sm:text-sm text-brown mt-2 max-w-sm leading-relaxed">${escapeHtml(t('hero_placeholder_sub'))}</p>
+                      <a href="#/admin" class="mt-5 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-ivory border border-sand hover:border-gold text-xs font-medium text-charcoal transition-colors">
+                        <i data-lucide="upload" class="w-3.5 h-3.5 text-gold"></i>
+                        <span>${escapeHtml(t('btn_open_admin'))}</span>
+                      </a>
+                    </div>
+                  `}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PORTFOLIO PREVIEW & CATEGORY FILTER ON HOME -->
+        ${renderProjectsSectionHtml(true)}
+
+        <!-- COMPACT ABOUT & CONTACT STRIP -->
+        <section class="border-t border-sand bg-beige/40 py-14 sm:py-16">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-ivory border border-sand rounded-2xl p-7 sm:p-8 flex flex-col justify-between">
+              <div>
+                <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium">${escapeHtml(t('about_eyebrow'))}</div>
+                <h2 class="font-editorial text-3xl font-semibold text-charcoal mt-1">${escapeHtml(t('about_title'))}</h2>
+                <p class="text-sm text-brown mt-3 leading-relaxed">
+                  ${escapeHtml(p.background || getDisplayIntro())}
+                </p>
+              </div>
+              <div class="mt-6">
+                <a href="#/about" class="inline-flex items-center gap-2 text-sm font-medium text-charcoal hover:text-gold transition-colors">
+                  <span>${state.lang === 'ne' ? 'पूर्ण परिचय र अनुभव हेर्नुहोस्' : 'Read Full Background & Experience'}</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-charcoal text-ivory border border-charcoal rounded-2xl p-7 sm:p-8 flex flex-col justify-between">
+              <div>
+                <div class="text-xs uppercase tracking-[0.16em] text-goldlight font-medium">${escapeHtml(t('contact_eyebrow'))}</div>
+                <h2 class="font-editorial text-3xl font-semibold text-ivory mt-1">${escapeHtml(t('contact_title'))}</h2>
+                <p class="text-sm text-ivory/75 mt-3 leading-relaxed">${escapeHtml(t('contact_sub'))}</p>
+              </div>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <a href="#/contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold text-charcoal text-sm font-medium hover:bg-goldlight transition-colors">
+                  <span>${escapeHtml(t('hero_btn_contact'))}</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+                <button type="button" data-action="open-qr-home" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-ivory/25 text-ivory text-sm font-medium hover:border-goldlight transition-colors">
+                  <i data-lucide="qr-code" class="w-4 h-4 text-goldlight"></i>
+                  <span>${escapeHtml(t('btn_qr_card'))}</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderProjectsSectionHtml(isHomePreview = false) {
+      const cats = state.data.categories;
+      const allProjects = state.data.projects;
+      const filtered = state.selectedCategory === 'all'
+        ? allProjects
+        : allProjects.filter((p) => p.category === state.selectedCategory);
+
+      const countFor = (catId) => catId === 'all'
+        ? allProjects.length
+        : allProjects.filter((p) => p.category === catId).length;
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 fade-in">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium">${escapeHtml(t('section_featured_eyebrow'))}</div>
+              <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-charcoal mt-1">${escapeHtml(t('section_featured_title'))}</h2>
+              <p class="text-sm text-brown mt-1.5 max-w-2xl">${escapeHtml(t('section_featured_sub'))}</p>
+            </div>
+            ${!isHomePreview ? `
+              <a href="#/admin" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-sand bg-beige/70 hover:border-gold text-xs font-medium text-charcoal shrink-0 self-start sm:self-auto transition-colors">
+                <i data-lucide="plus" class="w-4 h-4 text-gold"></i>
+                <span>${state.lang === 'ne' ? 'नयाँ परियोजना थप्नुहोस्' : 'Add Project in Admin'}</span>
+              </a>
+            ` : ''}
+          </div>
+
+          <!-- Category Filter Bar -->
+          <div class="flex flex-wrap gap-2 pb-2 mb-8" role="tablist" aria-label="Project Categories">
+            <button type="button" data-cat-filter="all" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition-colors ${state.selectedCategory === 'all' ? 'bg-charcoal text-ivory border-charcoal' : 'bg-ivory text-brown border-sand hover:border-gold hover:text-charcoal'}">
+              ${escapeHtml(t('filter_all'))} <span class="opacity-65 ml-1">(${state.lang === 'ne' ? toNepaliDigits(countFor('all')) : countFor('all')})</span>
+            </button>
+            ${cats.map((c) => {
+              const active = state.selectedCategory === c.id;
+              const cnt = countFor(c.id);
+              return `
+                <button type="button" data-cat-filter="${escapeHtml(c.id)}" class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium border transition-colors ${active ? 'bg-charcoal text-ivory border-charcoal' : 'bg-ivory text-brown border-sand hover:border-gold hover:text-charcoal'}">
+                  ${escapeHtml(state.lang === 'ne' ? (c.ne || c.en) : c.en)} <span class="opacity-65 ml-1">(${state.lang === 'ne' ? toNepaliDigits(cnt) : cnt})</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Project Grid or Authentic Empty State -->
+          ${filtered.length === 0 ? `
+            <div class="arch-placeholder arch-corner border border-dashed border-sand rounded-2xl p-10 sm:p-14 text-center">
+              <div class="w-14 h-14 mx-auto rounded-full bg-ivory border border-sand flex items-center justify-center mb-4">
+                <i data-lucide="folder-plus" class="w-6 h-6 text-gold"></i>
+              </div>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal">
+                ${escapeHtml(allProjects.length === 0 ? t('empty_projects_title') : t('empty_cat_title'))}
+              </h3>
+              <p class="text-sm text-brown mt-2 max-w-lg mx-auto leading-relaxed">
+                ${escapeHtml(allProjects.length === 0 ? t('empty_projects_desc') : t('empty_cat_desc'))}
+              </p>
+              <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <a href="#/admin" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">
+                  <i data-lucide="shield-check" class="w-4 h-4 text-goldlight"></i>
+                  <span>${escapeHtml(t('btn_open_admin'))}</span>
+                </a>
+                ${state.selectedCategory !== 'all' ? `
+                  <button type="button" data-cat-filter="all" class="px-4 py-2.5 rounded-xl border border-sand bg-ivory text-sm text-charcoal hover:bg-beige transition-colors">
+                    ${escapeHtml(t('filter_all'))}
+                  </button>
+                ` : ''}
+              </div>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+              ${filtered.map((proj) => {
+                const cover = (proj.photos || []).find((ph) => ph.isCover) || (proj.photos || [])[0];
+                const photoCount = (proj.photos || []).length;
+                return `
+                  <article class="group bg-ivory border border-sand rounded-2xl overflow-hidden flex flex-col hover:border-gold transition-all hover:shadow-md">
+                    <a href="#/project/${encodeURIComponent(proj.slug)}" class="block relative aspect-[4/3] bg-charcoal/95 overflow-hidden">
+                      ${cover ? `
+                        <img src="${escapeHtml(cover.url)}" alt="${escapeHtml(proj.name)}" loading="lazy" class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]" />
+                      ` : `
+                        <div class="w-full h-full arch-placeholder flex flex-col items-center justify-center text-brown text-xs p-4">
+                          <i data-lucide="image" class="w-6 h-6 text-gold mb-1.5"></i>
+                          <span>${state.lang === 'ne' ? 'तस्बिर अपलोड गरिएको छैन' : 'No cover photo uploaded'}</span>
+                        </div>
+                      `}
+                      <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ivory/95 text-[11px] font-medium text-charcoal border border-sand shadow-sm">
+                        ${escapeHtml(getCategoryLabel(proj.category))}
+                      </span>
+                      ${photoCount > 0 ? `
+                        <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-charcoal/80 text-[11px] text-ivory flex items-center gap-1">
+                          <i data-lucide="images" class="w-3 h-3 text-goldlight"></i>
+                          <span>${state.lang === 'ne' ? toNepaliDigits(photoCount) : photoCount}</span>
+                        </span>
+                      ` : ''}
+                    </a>
+
+                    <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                      <div>
+                        <div class="flex items-center justify-between gap-2 text-xs text-brown mb-2">
+                          <span class="inline-flex items-center gap-1 truncate">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold shrink-0"></i>
+                            <span class="truncate">${escapeHtml(proj.location || t('label_not_specified'))}</span>
+                          </span>
+                          <span class="shrink-0">${escapeHtml(proj.completionDate || '')}</span>
+                        </div>
+                        <h3 class="font-editorial text-2xl font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
+                          <a href="#/project/${encodeURIComponent(proj.slug)}">${escapeHtml(proj.name)}</a>
+                        </h3>
+                        <p class="text-sm text-brown mt-2 line-clamp-2 leading-relaxed">
+                          ${escapeHtml(proj.description || '')}
+                        </p>
+                      </div>
+
+                      <div class="mt-5 pt-4 border-t border-sand/70 flex items-center justify-between">
+                        <a href="#/project/${encodeURIComponent(proj.slug)}" class="inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-charcoal hover:text-gold transition-colors">
+                          <span>${escapeHtml(t('btn_view_project'))}</span>
+                          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                        <button type="button" data-share-slug="${escapeHtml(proj.slug)}" class="p-1.5 rounded-lg text-brown hover:bg-beige hover:text-charcoal transition-colors" title="${escapeHtml(t('btn_copy_link'))}" aria-label="Copy Project Link">
+                          <i data-lucide="link" class="w-4 h-4"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    function renderProjectDetailView(slug) {
+      const proj = state.data.projects.find((p) => p.slug === slug || p.id === slug);
+      if (!proj) {
+        return `
+          <section class="max-w-3xl mx-auto px-4 py-20 text-center fade-in">
+            <div class="w-14 h-14 mx-auto rounded-full bg-beige border border-sand flex items-center justify-center mb-4">
+              <i data-lucide="search-x" class="w-6 h-6 text-gold"></i>
+            </div>
+            <h1 class="font-editorial text-3xl font-semibold text-charcoal">${state.lang === 'ne' ? 'परियोजना फेला परेन' : 'Project Not Found'}</h1>
+            <p class="text-sm text-brown mt-2">${state.lang === 'ne' ? 'यो परियोजना हटाइएको वा लिङ्क गलत हुन सक्छ।' : 'This project link may have been removed or is not yet published on this browser.'}</p>
+            <a href="#/projects" class="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-charcoal text-ivory text-sm font-medium">
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+              <span>${escapeHtml(t('btn_back_projects'))}</span>
+            </a>
+          </section>
+        `;
+      }
+
+      const photos = proj.photos || [];
+      if (state.activeGalleryIndex >= photos.length) state.activeGalleryIndex = 0;
+      const activePhoto = photos[state.activeGalleryIndex] || null;
+
+      const respList = (proj.responsibilities || '').split('\n').map((s) => s.trim()).filter(Boolean);
+      const matList = (proj.materials || '').split(',').map((s) => s.trim()).filter(Boolean);
+
+      return `
+        <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 fade-in">
+          <!-- Top Breadcrumb & Share Controls -->
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+            <a href="#/projects" class="inline-flex items-center gap-2 text-sm font-medium text-brown hover:text-charcoal transition-colors">
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+              <span>${escapeHtml(t('btn_back_projects'))}</span>
+            </a>
+            <div class="flex items-center gap-2">
+              <button type="button" data-share-slug="${escapeHtml(proj.slug)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-sand bg-ivory hover:bg-beige text-xs font-medium text-charcoal transition-colors">
+                <i data-lucide="link" class="w-3.5 h-3.5 text-gold"></i>
+                <span>${escapeHtml(t('btn_copy_link'))}</span>
+              </button>
+              <button type="button" data-qr-slug="${escapeHtml(proj.slug)}" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-sand bg-beige hover:border-gold text-xs font-medium text-charcoal transition-colors">
+                <i data-lucide="qr-code" class="w-3.5 h-3.5 text-gold"></i>
+                <span>${escapeHtml(t('btn_share_project'))}</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project Title Header -->
+          <div class="mb-8">
+            <span class="inline-block px-3 py-1 rounded-full bg-beige border border-sand text-xs font-medium text-brown mb-3">
+              ${escapeHtml(getCategoryLabel(proj.category))}
+            </span>
+            <h1 class="font-editorial text-4xl sm:text-5xl font-semibold text-charcoal leading-tight">${escapeHtml(proj.name)}</h1>
+            <div class="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-brown">
+              ${proj.location ? `<span class="inline-flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-gold"></i>${escapeHtml(proj.location)}</span>` : ''}
+              ${proj.completionDate ? `<span class="inline-flex items-center gap-1.5"><i data-lucide="calendar" class="w-4 h-4 text-gold"></i>${escapeHtml(proj.completionDate)}</span>` : ''}
+              ${proj.duration ? `<span class="inline-flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4 text-gold"></i>${escapeHtml(proj.duration)}</span>` : ''}
+            </div>
+          </div>
+
+          <!-- INTERACTIVE PHOTO GALLERY (Preserves original aspect ratio, zero distortion) -->
+          <section class="mb-12" aria-label="${escapeHtml(t('label_gallery'))}">
+            ${photos.length === 0 ? `
+              <div class="arch-placeholder arch-corner border border-dashed border-sand rounded-2xl aspect-[16/9] flex flex-col items-center justify-center p-8 text-center">
+                <i data-lucide="image" class="w-8 h-8 text-gold mb-2"></i>
+                <p class="font-medium text-charcoal">${state.lang === 'ne' ? 'यस परियोजनामा तस्बिर अपलोड गरिएको छैन' : 'No photographs uploaded for this project yet'}</p>
+              </div>
+            ` : `
+              <div class="bg-charcoal rounded-2xl overflow-hidden border border-sand shadow-sm">
+                <!-- Main High-Res Stage (Touch Swipe Enabled) -->
+                <div id="gallery-stage" class="relative h-[320px] sm:h-[480px] lg:h-[580px] flex items-center justify-center bg-charcoal select-none">
+                  <img id="gallery-main-img" src="${escapeHtml(activePhoto.url)}" alt="${escapeHtml(activePhoto.caption || proj.name)}" class="photo-natural w-full h-full cursor-zoom-in" />
+
+                  <!-- Top Left Counter & Angle -->
+                  <div class="absolute top-3 left-3 sm:top-4 sm:left-4 flex items-center gap-2">
+                    <span id="gallery-counter" class="px-3 py-1 rounded-full bg-charcoal/80 backdrop-blur text-xs font-medium text-goldlight border border-ivory/15">
+                      ${escapeHtml(I18N[state.lang].img_of(state.activeGalleryIndex + 1, photos.length))}
+                    </span>
+                    ${activePhoto.angle ? `
+                      <span class="px-3 py-1 rounded-full bg-charcoal/80 backdrop-blur text-xs text-ivory/90 border border-ivory/15">
+                        ${escapeHtml(t('angle_labels')[activePhoto.angle] || activePhoto.angle)}
+                      </span>
+                    ` : ''}
+                  </div>
+
+                  <!-- Top Right Fullscreen Button -->
+                  <button type="button" id="gallery-open-lb" class="absolute top-3 right-3 sm:top-4 sm:right-4 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-charcoal/80 hover:bg-charcoal text-xs font-medium text-ivory border border-ivory/20 transition-colors">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-goldlight"></i>
+                    <span class="hidden sm:inline">${escapeHtml(t('btn_fullscreen'))}</span>
+                  </button>
+
+                  ${photos.length > 1 ? `
+                    <button type="button" id="gallery-prev" class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 p-2.5 sm:p-3 rounded-full bg-charcoal/75 hover:bg-charcoal text-ivory border border-ivory/20 transition-colors" aria-label="Previous Photo">
+                      <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                    </button>
+                    <button type="button" id="gallery-next" class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 p-2.5 sm:p-3 rounded-full bg-charcoal/75 hover:bg-charcoal text-ivory border border-ivory/20 transition-colors" aria-label="Next Photo">
+                      <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </button>
+                  ` : ''}
+                </div>
+
+                <!-- Caption & Hint Bar -->
+                <div class="px-4 sm:px-6 py-3 bg-ink/90 border-t border-ivory/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+                  <span class="text-ivory/90">${escapeHtml(activePhoto.caption || (t('angle_labels')[activePhoto.angle] || proj.name))}</span>
+                  <span class="text-ivory/55">${escapeHtml(t('gallery_swipe_hint'))}</span>
+                </div>
+              </div>
+
+              <!-- Thumbnail Strip -->
+              ${photos.length > 1 ? `
+                <div class="mt-4 flex gap-2.5 overflow-x-auto pb-2" role="list" aria-label="Gallery Thumbnails">
+                  ${photos.map((ph, idx) => `
+                    <button type="button" data-thumb-idx="${idx}" class="relative shrink-0 w-24 h-18 sm:w-28 sm:h-20 rounded-xl overflow-hidden bg-charcoal border-2 transition-all ${idx === state.activeGalleryIndex ? 'border-gold ring-2 ring-gold/30' : 'border-transparent opacity-70 hover:opacity-100'}">
+                      <img src="${escapeHtml(ph.url)}" alt="${escapeHtml(ph.caption || `Photo ${idx + 1}`)}" class="w-full h-full object-contain" />
+                      ${ph.angle ? `<span class="absolute bottom-0 inset-x-0 bg-charcoal/75 text-[9px] text-ivory/90 px-1 py-0.5 truncate">${escapeHtml(t('angle_labels')[ph.angle] || ph.angle)}</span>` : ''}
+                    </button>
+                  `).join('')}
+                </div>
+              ` : ''}
+            `}
+          </section>
+
+          <!-- STRUCTURED PROJECT INFORMATION GRID -->
+          <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+            <!-- Left Metadata Card -->
+            <div class="lg:col-span-4 space-y-4">
+              <div class="bg-beige/60 border border-sand rounded-2xl p-6 space-y-4">
+                <div>
+                  <div class="text-[11px] uppercase tracking-[0.15em] text-brown">${escapeHtml(t('label_location'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-0.5">${escapeHtml(proj.location || t('label_not_specified'))}</div>
+                </div>
+                <div class="border-t border-sand/80 pt-3">
+                  <div class="text-[11px] uppercase tracking-[0.15em] text-brown">${escapeHtml(t('label_duration'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-0.5">${escapeHtml(proj.duration || t('label_not_specified'))}</div>
+                </div>
+                <div class="border-t border-sand/80 pt-3">
+                  <div class="text-[11px] uppercase tracking-[0.15em] text-brown">${escapeHtml(t('label_completion'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-0.5">${escapeHtml(proj.completionDate || t('label_not_specified'))}</div>
+                </div>
+                <div class="border-t border-sand/80 pt-3">
+                  <div class="text-[11px] uppercase tracking-[0.15em] text-brown">${escapeHtml(t('label_role'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-0.5">${escapeHtml(proj.role || t('label_not_specified'))}</div>
+                </div>
+              </div>
+
+              ${matList.length > 0 ? `
+                <div class="bg-ivory border border-sand rounded-2xl p-6">
+                  <h2 class="text-xs uppercase tracking-[0.15em] text-gold font-semibold mb-3">${escapeHtml(t('label_materials'))}</h2>
+                  <div class="flex flex-wrap gap-2">
+                    ${matList.map((m) => `<span class="px-3 py-1 rounded-full bg-beige border border-sand text-xs text-charcoal">${escapeHtml(m)}</span>`).join('')}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+
+            <!-- Right Narrative Details -->
+            <div class="lg:col-span-8 space-y-8">
+              <div>
+                <h2 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal mb-3">${escapeHtml(t('label_description'))}</h2>
+                <p class="text-sm sm:text-base text-ink/90 leading-relaxed whitespace-pre-line">${escapeHtml(proj.description || t('label_not_specified'))}</p>
+              </div>
+
+              ${respList.length > 0 ? `
+                <div class="border-t border-sand pt-6">
+                  <h2 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal mb-3">${escapeHtml(t('label_responsibilities'))}</h2>
+                  <ul class="space-y-2 text-sm sm:text-base text-ink/90">
+                    ${respList.map((item) => `
+                      <li class="flex items-start gap-2.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+                        <span>${escapeHtml(item.replace(/^[-•*]\s*/, ''))}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+              ` : ''}
+
+              ${proj.challenges ? `
+                <div class="border-t border-sand pt-6">
+                  <h2 class="font-editorial text-2xl sm:text-3xl font-semibold text-charcoal mb-3">${escapeHtml(t('label_challenges'))}</h2>
+                  <div class="bg-beige/50 border border-sand rounded-2xl p-5 sm:p-6 text-sm sm:text-base text-ink/90 leading-relaxed whitespace-pre-line">
+                    ${escapeHtml(proj.challenges)}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          </section>
+        </article>
+      `;
+    }
+
+    function renderAboutView() {
+      const p = state.data.profile;
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 fade-in">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Profile Sidebar -->
+            <div class="lg:col-span-4 space-y-6">
+              <div class="rounded-2xl overflow-hidden border border-sand bg-beige/60">
+                ${p.profilePhoto ? `
+                  <div class="aspect-[4/5] bg-charcoal/5">
+                    <img src="${escapeHtml(p.profilePhoto)}" alt="${escapeHtml(getDisplayName())}" class="w-full h-full object-contain bg-beige" />
+                  </div>
+                ` : `
+                  <div class="aspect-[4/5] arch-placeholder arch-corner flex flex-col items-center justify-center p-8 text-center">
+                    <i data-lucide="user-round" class="w-10 h-10 text-gold mb-3"></i>
+                    <p class="font-editorial text-xl font-semibold text-charcoal">${escapeHtml(t('profile_placeholder_label'))}</p>
+                    <p class="text-xs text-brown mt-1">${escapeHtml(t('profile_placeholder_sub'))}</p>
+                  </div>
+                `}
+              </div>
+
+              <div class="bg-ivory border border-sand rounded-2xl p-6 space-y-3">
+                <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium">${escapeHtml(getDisplayExperience())}</div>
+                <h1 class="font-editorial text-3xl font-semibold text-charcoal">${escapeHtml(getDisplayName())}</h1>
+                <p class="text-xs uppercase tracking-[0.12em] text-brown">${escapeHtml(getDisplayTitle())}</p>
+                <p class="text-xs text-brown/80 pt-2 border-t border-sand">${escapeHtml(t('about_edit_hint'))}</p>
+              </div>
+            </div>
+
+            <!-- Main Bio & Experience -->
+            <div class="lg:col-span-8 space-y-10">
+              <div>
+                <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium">${escapeHtml(t('about_eyebrow'))}</div>
+                <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-charcoal mt-1">${escapeHtml(t('about_title'))}</h2>
+              </div>
+
+              <div class="space-y-3">
+                <h3 class="font-editorial text-2xl font-semibold text-charcoal">${escapeHtml(t('about_background'))}</h3>
+                <p class="text-sm sm:text-base text-ink/90 leading-relaxed whitespace-pre-line">
+                  ${escapeHtml(p.background || getDisplayIntro())}
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-beige/55 border border-sand rounded-2xl p-6">
+                  <div class="flex items-center gap-2 mb-3">
+                    <i data-lucide="compass" class="w-5 h-5 text-gold"></i>
+                    <h3 class="font-editorial text-2xl font-semibold text-charcoal">${escapeHtml(t('about_philosophy'))}</h3>
+                  </div>
+                  <p class="text-sm text-ink/90 leading-relaxed whitespace-pre-line">
+                    ${escapeHtml(p.designPhilosophy || (state.lang === 'ne' ? 'प्रशासन ड्यासबोर्डबाट आफ्नो डिजाइन दर्शन थप्नुहोस्।' : 'Add your personal design philosophy in the Admin Dashboard to communicate how you balance aesthetics, function, and Nepali architectural warmth.'))}
+                  </p>
+                </div>
+
+                <div class="bg-beige/55 border border-sand rounded-2xl p-6">
+                  <div class="flex items-center gap-2 mb-3">
+                    <i data-lucide="hard-hat" class="w-5 h-5 text-gold"></i>
+                    <h3 class="font-editorial text-2xl font-semibold text-charcoal">${escapeHtml(t('about_site_mgmt'))}</h3>
+                  </div>
+                  <p class="text-sm text-ink/90 leading-relaxed whitespace-pre-line">
+                    ${escapeHtml(p.siteManagementExp || (state.lang === 'ne' ? 'प्रशासन ड्यासबोर्डबाट आफ्नो साइट व्यवस्थापन अनुभव थप्नुहोस्।' : 'Highlight your hands-on site supervision, contractor coordination, quality control, and timeline management experience via the Admin Dashboard.'))}
+                  </p>
+                </div>
+              </div>
+
+              <!-- Skills -->
+              <div class="border-t border-sand pt-8">
+                <h3 class="font-editorial text-2xl font-semibold text-charcoal mb-4">${escapeHtml(t('about_skills'))}</h3>
+                <div class="flex flex-wrap gap-2.5">
+                  ${(p.skills || []).map((sk) => `
+                    <span class="px-4 py-2 rounded-full bg-ivory border border-sand text-xs sm:text-sm font-medium text-charcoal">${escapeHtml(sk)}</span>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Work Experience -->
+              <div class="border-t border-sand pt-8">
+                <h3 class="font-editorial text-2xl font-semibold text-charcoal mb-5">${escapeHtml(t('about_experience'))}</h3>
+                <div class="space-y-4">
+                  ${(p.workExperience || []).map((exp) => `
+                    <div class="bg-ivory border border-sand rounded-2xl p-5 sm:p-6">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <h4 class="text-base font-semibold text-charcoal">${escapeHtml(exp.role)}</h4>
+                        <span class="text-xs font-medium text-gold">${escapeHtml(exp.period)}</span>
+                      </div>
+                      <div class="text-xs uppercase tracking-wider text-brown mt-1">${escapeHtml(exp.organization)}</div>
+                      <p class="text-sm text-ink/85 mt-3 leading-relaxed">${escapeHtml(exp.summary)}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderContactView() {
+      const c = state.data.contact;
+      const cleanPhone = (c.phone || '').replace(/[^\d+]/g, '');
+      const cleanWa = (c.whatsapp || '').replace(/[^\d]/g, '');
+
+      const actionBtn = (href, icon, label, primary = false) => {
+        if (href) {
+          return `
+            <a href="${escapeHtml(href)}" ${href.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : ''} class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl text-sm font-medium transition-colors ${primary ? 'bg-charcoal text-ivory hover:bg-ink' : 'border border-sand bg-ivory hover:border-gold hover:bg-beige/60 text-charcoal'}">
+              <i data-lucide="${icon}" class="w-4 h-4 ${primary ? 'text-goldlight' : 'text-gold'}"></i>
+              <span>${escapeHtml(label)}</span>
+            </a>
+          `;
+        }
+        return `
+          <button type="button" data-missing-contact="1" class="inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl text-sm font-medium border border-dashed border-sand bg-beige/40 text-brown/75 hover:border-gold transition-colors">
+            <i data-lucide="${icon}" class="w-4 h-4 text-brown/60"></i>
+            <span>${escapeHtml(label)}</span>
+          </button>
+        `;
+      };
+
+      return `
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 fade-in">
+          <div class="max-w-2xl mb-10">
+            <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium">${escapeHtml(t('contact_eyebrow'))}</div>
+            <h1 class="font-editorial text-4xl sm:text-5xl font-semibold text-charcoal mt-1">${escapeHtml(t('contact_title'))}</h1>
+            <p class="text-sm sm:text-base text-brown mt-3 leading-relaxed">${escapeHtml(t('contact_sub'))}</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Direct Contact Details -->
+            <div class="lg:col-span-7 bg-ivory border border-sand rounded-2xl p-6 sm:p-8 space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="p-4 rounded-xl bg-beige/50 border border-sand/80">
+                  <div class="text-[11px] uppercase tracking-[0.14em] text-brown">${escapeHtml(t('contact_phone'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-1">${escapeHtml(c.phone || t('contact_not_set'))}</div>
+                </div>
+                <div class="p-4 rounded-xl bg-beige/50 border border-sand/80">
+                  <div class="text-[11px] uppercase tracking-[0.14em] text-brown">${escapeHtml(t('contact_whatsapp'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-1">${escapeHtml(c.whatsapp || t('contact_not_set'))}</div>
+                </div>
+                <div class="p-4 rounded-xl bg-beige/50 border border-sand/80">
+                  <div class="text-[11px] uppercase tracking-[0.14em] text-brown">${escapeHtml(t('contact_email'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-1 break-all">${escapeHtml(c.email || t('contact_not_set'))}</div>
+                </div>
+                <div class="p-4 rounded-xl bg-beige/50 border border-sand/80">
+                  <div class="text-[11px] uppercase tracking-[0.14em] text-brown">${escapeHtml(t('contact_office'))}</div>
+                  <div class="text-sm font-medium text-charcoal mt-1">${escapeHtml(c.officeLocation || t('contact_not_set'))}</div>
+                </div>
+              </div>
+
+              <!-- Functional Action Buttons -->
+              <div class="pt-4 border-t border-sand">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  ${actionBtn(cleanPhone ? `tel:${cleanPhone}` : '', 'phone', t('btn_call_now'), true)}
+                  ${actionBtn(cleanWa ? `https://wa.me/${cleanWa}` : '', 'message-circle', t('btn_whatsapp_me'), true)}
+                  ${actionBtn(c.email ? `mailto:${c.email}` : '', 'mail', t('btn_email_me'))}
+                  ${actionBtn(c.googleMapsUrl || '', 'map-pin', t('btn_find_location'))}
+                  ${actionBtn(c.instagramUrl || '', 'instagram', t('btn_follow_instagram'))}
+                  ${actionBtn(c.facebookUrl || '', 'facebook', t('btn_follow_facebook'))}
+                </div>
+                ${c.linkedinUrl ? `
+                  <div class="mt-3">
+                    ${actionBtn(c.linkedinUrl, 'linkedin', t('btn_linkedin'))}
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+
+            <!-- Right QR Business Card Box -->
+            <div class="lg:col-span-5 bg-charcoal text-ivory rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <div class="text-xs uppercase tracking-[0.16em] text-goldlight">${escapeHtml(t('qr_modal_eyebrow'))}</div>
+                <h2 class="font-editorial text-2xl sm:text-3xl font-semibold mt-1">${escapeHtml(getDisplayName())}</h2>
+                <p class="text-xs text-ivory/70 mt-1">${escapeHtml(getDisplayTitle())}</p>
+
+                <div class="mt-6 bg-white rounded-xl p-4 inline-flex flex-col items-center">
+                  <canvas id="contact-qr-canvas" width="180" height="180" class="w-40 h-40"></canvas>
+                </div>
+                <p class="text-xs text-ivory/65 mt-3">${escapeHtml(t('qr_scan_hint'))}</p>
+              </div>
+
+              <div class="mt-6 flex flex-wrap gap-2.5">
+                <button type="button" data-action="copy-home-url" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold text-charcoal text-xs font-medium hover:bg-goldlight transition-colors">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>${escapeHtml(t('btn_copy_link'))}</span>
+                </button>
+                <a href="#/admin" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-ivory/20 text-ivory text-xs font-medium hover:border-goldlight transition-colors">
+                  <i data-lucide="settings" class="w-3.5 h-3.5 text-goldlight"></i>
+                  <span>${state.lang === 'ne' ? 'सम्पर्क सम्पादन' : 'Edit Contact Info'}</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* =========================================================================
+       9. ADMIN DASHBOARD (AUTH, PROJECTS CRUD, MULTI-PHOTO, REORDER,
+          CATEGORIES, PROFILE/ABOUT, CONTACT/SOCIAL, QR CARD, FIREBASE SETUP)
+    ========================================================================= */
+    function renderAdminView() {
+      if (!state.isAdminAuthenticated) {
+        return renderAdminLoginView();
+      }
+
+      const tabs = [
+        { id: 'projects', icon: 'folder-kanban', label: t('tab_projects') },
+        { id: 'categories', icon: 'tags', label: t('tab_categories') },
+        { id: 'profile', icon: 'user-pen', label: t('tab_profile') },
+        { id: 'contact', icon: 'phone-call', label: t('tab_contact') },
+        { id: 'qr', icon: 'qr-code', label: t('tab_qr') },
+        { id: 'firebase', icon: 'database', label: t('tab_firebase') },
+      ];
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 fade-in">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-sand">
+            <div>
+              <div class="text-xs uppercase tracking-[0.16em] text-gold font-medium">${escapeHtml(t('admin_eyebrow'))}</div>
+              <h1 class="font-editorial text-3xl sm:text-4xl font-semibold text-charcoal mt-0.5">${escapeHtml(t('admin_title'))}</h1>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <a href="#/" class="px-3.5 py-2 rounded-lg border border-sand bg-ivory hover:bg-beige text-xs font-medium text-charcoal transition-colors">
+                ${state.lang === 'ne' ? 'साइट हेर्नुहोस्' : 'View Live Site'}
+              </a>
+              <button type="button" id="admin-logout-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-charcoal text-ivory hover:bg-ink text-xs font-medium transition-colors">
+                <i data-lucide="log-out" class="w-3.5 h-3.5 text-goldlight"></i>
+                <span>${escapeHtml(t('admin_logout'))}</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Admin Tabs -->
+          <div class="flex flex-wrap gap-2 py-5 border-b border-sand/70">
+            ${tabs.map((tb) => `
+              <button type="button" data-admin-tab="${tb.id}" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors ${state.adminTab === tb.id ? 'bg-charcoal text-ivory border-charcoal' : 'bg-ivory text-brown border-sand hover:border-gold hover:text-charcoal'}">
+                <i data-lucide="${tb.icon}" class="w-4 h-4 ${state.adminTab === tb.id ? 'text-goldlight' : 'text-gold'}"></i>
+                <span>${escapeHtml(tb.label)}</span>
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="mt-8">
+            ${state.adminTab === 'projects' ? renderAdminProjectsTab() : ''}
+            ${state.adminTab === 'categories' ? renderAdminCategoriesTab() : ''}
+            ${state.adminTab === 'profile' ? renderAdminProfileTab() : ''}
+            ${state.adminTab === 'contact' ? renderAdminContactTab() : ''}
+            ${state.adminTab === 'qr' ? renderAdminQrTab() : ''}
+            ${state.adminTab === 'firebase' ? renderAdminFirebaseTab() : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderAdminLoginView() {
+      const hasLocalHash = Boolean(safeLSGet('portfolio_admin_hash'));
+      const fbConnected = FirebaseAdapter.enabled;
+
+      return `
+        <section class="max-w-md mx-auto px-4 py-14 sm:py-20 fade-in">
+          <div class="bg-ivory border border-sand rounded-2xl p-7 sm:p-8 shadow-sm">
+            <div class="w-12 h-12 rounded-full bg-beige border border-gold/60 flex items-center justify-center mb-4">
+              <i data-lucide="lock" class="w-5 h-5 text-gold"></i>
+            </div>
+
+            ${fbConnected ? `
+              <h1 class="font-editorial text-3xl font-semibold text-charcoal">${escapeHtml(t('admin_login_title'))}</h1>
+              <p class="text-xs text-brown mt-1.5">Sign in with your Firebase Authentication admin email and password.</p>
+              <form id="firebase-login-form" class="mt-6 space-y-4">
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1.5">Admin Email</label>
+                  <input type="email" id="fb-login-email" required class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="admin@yourdomain.com" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1.5">Password</label>
+                  <input type="password" id="fb-login-pass" required class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="••••••••" />
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">
+                  Sign In with Firebase
+                </button>
+              </form>
+            ` : `
+              <h1 class="font-editorial text-3xl font-semibold text-charcoal">
+                ${escapeHtml(hasLocalHash ? t('admin_login_title') : t('admin_setup_title'))}
+              </h1>
+              <p class="text-xs text-brown mt-1.5 leading-relaxed">
+                ${escapeHtml(hasLocalHash ? 'Enter your private admin passcode to manage projects, photos, and profile details.' : t('admin_setup_desc'))}
+              </p>
+
+              <form id="local-login-form" class="mt-6 space-y-4">
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1.5">
+                    ${hasLocalHash ? 'Admin Passcode' : 'Create Private Passcode (min 4 characters)'}
+                  </label>
+                  <input type="password" id="local-passcode" minlength="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="Enter private passcode" />
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">
+                  ${hasLocalHash ? 'Unlock Admin Dashboard' : 'Set Passcode & Open Dashboard'}
+                </button>
+              </form>
+            `}
+
+            <div class="mt-6 pt-5 border-t border-sand text-[11px] text-brown leading-relaxed">
+              <strong>Security Note:</strong> No credentials or API keys are hardcoded in the frontend. You can connect Firebase Authentication, Firestore, and Storage inside the <em>Firebase &amp; Backup</em> tab.
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderAdminProjectsTab() {
+      const editing = state.editingProjectId
+        ? state.data.projects.find((p) => p.id === state.editingProjectId)
+        : null;
+
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Left: Add / Edit Project Form -->
+          <div class="lg:col-span-7 bg-ivory border border-sand rounded-2xl p-6 sm:p-7">
+            <div class="flex items-center justify-between mb-5">
+              <h2 class="font-editorial text-2xl font-semibold text-charcoal">
+                ${editing ? (state.lang === 'ne' ? 'परियोजना सम्पादन गर्नुहोस्' : 'Edit Project') : (state.lang === 'ne' ? 'नयाँ परियोजना थप्नुहोस्' : 'Add New Project')}
+              </h2>
+              ${editing ? `
+                <button type="button" id="cancel-edit-project" class="text-xs font-medium text-brown hover:text-charcoal underline">
+                  ${escapeHtml(t('btn_cancel'))}
+                </button>
+              ` : ''}
+            </div>
+
+            <form id="project-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1">Project Name *</label>
+                  <input type="text" id="pf-name" required value="${escapeHtml(editing ? editing.name : '')}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="e.g., Lalitpur Residence Interior" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1">Category *</label>
+                  <select id="pf-category" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold">
+                    ${state.data.categories.map((c) => `
+                      <option value="${escapeHtml(c.id)}" ${editing && editing.category === c.id ? 'selected' : ''}>
+                        ${escapeHtml(c.en)} (${escapeHtml(c.ne)})
+                      </option>
+                    `).join('')}
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1">Project Location</label>
+                  <input type="text" id="pf-location" value="${escapeHtml(editing ? editing.location : '')}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="e.g., Kathmandu, Nepal" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1">Project Duration</label>
+                  <input type="text" id="pf-duration" value="${escapeHtml(editing ? editing.duration : '')}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="e.g., 4 Months" />
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-charcoal mb-1">Completion Date</label>
+                  <input type="text" id="pf-date" value="${escapeHtml(editing ? editing.completionDate : '')}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="e.g., Oct 2025" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-charcoal mb-1">My Role</label>
+                <input type="text" id="pf-role" value="${escapeHtml(editing ? editing.role : '')}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="e.g., Lead Interior Designer & Site Manager" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-charcoal mb-1">Project Description</label>
+                <textarea id="pf-desc" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="Describe the spatial concept, client brief, and design outcome...">${escapeHtml(editing ? editing.description : '')}</textarea>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-charcoal mb-1">My Responsibilities (one per line)</label>
+                <textarea id="pf-resp" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="Space planning & 3D visualization&#10;Material sourcing & vendor management&#10;Daily site supervision">${escapeHtml(editing ? editing.responsibilities : '')}</textarea>
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-charcoal mb-1">Materials Used (comma-separated)</label>
+                <input type="text" id="pf-materials" value="${escapeHtml(editing ? editing.materials : '')}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="e.g., Natural Teak Veneer, Travertine, Brushed Brass, Matte Laminate" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-medium text-charcoal mb-1">Challenges and Solutions</label>
+                <textarea id="pf-challenges" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm focus:outline-none focus:border-gold" placeholder="Explain site constraints, structural or lighting challenges, and how you resolved them...">${escapeHtml(editing ? editing.challenges : '')}</textarea>
+              </div>
+
+              <!-- MULTI-PHOTO UPLOADER + COVER SELECTION + REORDER -->
+              <div class="pt-3 border-t border-sand">
+                <label class="block text-xs font-medium text-charcoal mb-2">Project Photographs (Upload Multiple — Original Aspect Ratio Preserved)</label>
+                <label class="flex flex-col items-center justify-center border-2 border-dashed border-sand hover:border-gold rounded-xl p-5 bg-beige/40 cursor-pointer transition-colors">
+                  <i data-lucide="upload-cloud" class="w-6 h-6 text-gold mb-1.5"></i>
+                  <span class="text-xs font-medium text-charcoal">Click to select multiple photographs (JPG, PNG, WebP)</span>
+                  <span class="text-[11px] text-brown mt-0.5">Original photos are saved untouched — select cover, reorder, and add angles/captions below.</span>
+                  <input type="file" id="pf-photos-input" accept="image/*" multiple class="hidden" />
+                </label>
+
+                <div id="draft-photos-list" class="mt-4 space-y-3">
+                  ${renderDraftPhotosHtml()}
+                </div>
+              </div>
+
+              <div class="pt-3 flex items-center gap-3">
+                <button type="submit" class="px-6 py-3 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">
+                  ${editing ? 'Save Project Updates' : 'Publish Project'}
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right: Existing Projects List -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-editorial text-2xl font-semibold text-charcoal">
+                Saved Projects (${state.data.projects.length})
+              </h2>
+            </div>
+
+            ${state.data.projects.length === 0 ? `
+              <div class="bg-beige/50 border border-dashed border-sand rounded-2xl p-8 text-center">
+                <p class="text-sm text-brown">No projects published yet. Use the form on the left to upload your first real project.</p>
+              </div>
+            ` : `
+              <div class="space-y-3">
+                ${state.data.projects.map((proj) => {
+                  const cover = (proj.photos || []).find((ph) => ph.isCover) || (proj.photos || [])[0];
+                  return `
+                    <div class="bg-ivory border border-sand rounded-xl p-4 flex items-center gap-4">
+                      <div class="w-16 h-16 rounded-lg bg-charcoal/95 overflow-hidden shrink-0 flex items-center justify-center">
+                        ${cover ? `<img src="${escapeHtml(cover.url)}" alt="" class="w-full h-full object-contain" />` : `<i data-lucide="image" class="w-5 h-5 text-gold"></i>`}
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <div class="font-medium text-sm text-charcoal truncate">${escapeHtml(proj.name)}</div>
+                        <div class="text-xs text-brown truncate">${escapeHtml(getCategoryLabel(proj.category))} · ${(proj.photos || []).length} photo(s)</div>
+                        <div class="mt-2 flex flex-wrap gap-2">
+                          <a href="#/project/${encodeURIComponent(proj.slug)}" class="text-[11px] font-medium text-gold hover:underline">View</a>
+                          <button type="button" data-edit-project="${escapeHtml(proj.id)}" class="text-[11px] font-medium text-charcoal hover:underline">Edit</button>
+                          <button type="button" data-delete-project="${escapeHtml(proj.id)}" class="text-[11px] font-medium text-red-700 hover:underline">Delete</button>
+                        </div>
+                      </div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderDraftPhotosHtml() {
+      if (!state.draftPhotos.length) {
+        return `<p class="text-xs text-brown italic">No photographs attached yet.</p>`;
+      }
+      const angles = ['front', 'left', 'right', 'interior', 'closeup', 'before', 'after', 'general'];
+      return state.draftPhotos.map((ph, idx) => `
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 p-3 rounded-xl border ${ph.isCover ? 'border-gold bg-beige/40' : 'border-sand bg-white'}">
+          <div class="w-20 h-16 rounded-lg bg-charcoal overflow-hidden shrink-0 flex items-center justify-center">
+            <img src="${escapeHtml(ph.url)}" alt="" class="w-full h-full object-contain" />
+          </div>
+          <div class="flex-1 w-full space-y-2">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <select data-photo-angle="${idx}" class="px-2.5 py-1.5 rounded-lg border border-sand bg-ivory text-xs">
+                ${angles.map((a) => `<option value="${a}" ${ph.angle === a ? 'selected' : ''}>${escapeHtml(I18N.en.angle_labels[a])}</option>`).join('')}
+              </select>
+              <input type="text" data-photo-caption="${idx}" value="${escapeHtml(ph.caption || '')}" placeholder="Optional photo caption" class="px-2.5 py-1.5 rounded-lg border border-sand bg-ivory text-xs" />
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-[11px]">
+              <button type="button" data-photo-cover="${idx}" class="px-2.5 py-1 rounded-md font-medium ${ph.isCover ? 'bg-gold text-charcoal' : 'bg-beige text-brown hover:text-charcoal'}">
+                ${ph.isCover ? '★ Cover Image' : 'Set as Cover'}
+              </button>
+              <button type="button" data-photo-move="${idx}:-1" ${idx === 0 ? 'disabled' : ''} class="px-2 py-1 rounded-md border border-sand text-charcoal disabled:opacity-35">↑ Up</button>
+              <button type="button" data-photo-move="${idx}:1" ${idx === state.draftPhotos.length - 1 ? 'disabled' : ''} class="px-2 py-1 rounded-md border border-sand text-charcoal disabled:opacity-35">↓ Down</button>
+              <button type="button" data-photo-remove="${idx}" class="ml-auto px-2 py-1 rounded-md text-red-700 hover:bg-red-50">Remove</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderAdminCategoriesTab() {
+      return `
+        <div class="max-w-3xl space-y-6">
+          <div class="bg-ivory border border-sand rounded-2xl p-6">
+            <h2 class="font-editorial text-2xl font-semibold text-charcoal mb-4">Add New Project Category</h2>
+            <form id="category-form" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <input type="text" id="cat-en" required placeholder="English Name (e.g., Hospitality)" class="px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+              <input type="text" id="cat-ne" placeholder="Nepali Name (e.g., हस्पिटालिटी)" class="px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">Add Category</button>
+            </form>
+          </div>
+
+          <div class="bg-ivory border border-sand rounded-2xl p-6">
+            <h2 class="font-editorial text-2xl font-semibold text-charcoal mb-4">Active Categories (${state.data.categories.length})</h2>
+            <div class="divide-y divide-sand">
+              ${state.data.categories.map((c) => `
+                <div class="py-3 flex items-center justify-between gap-3">
+                  <div>
+                    <div class="text-sm font-medium text-charcoal">${escapeHtml(c.en)}</div>
+                    <div class="text-xs text-brown">${escapeHtml(c.ne || '—')}</div>
+                  </div>
+                  ${c.builtIn ? `
+                    <span class="text-[11px] px-2.5 py-1 rounded-full bg-beige text-brown">Core Category</span>
+                  ` : `
+                    <button type="button" data-delete-cat="${escapeHtml(c.id)}" class="text-xs text-red-700 hover:underline">Remove</button>
+                  `}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAdminProfileTab() {
+      const p = state.data.profile;
+      const expText = (p.workExperience || [])
+        .map((e) => `${e.role} | ${e.organization} | ${e.period} | ${e.summary}`)
+        .join('\n');
+
+      return `
+        <form id="profile-form" class="max-w-4xl bg-ivory border border-sand rounded-2xl p-6 sm:p-8 space-y-6">
+          <h2 class="font-editorial text-2xl font-semibold text-charcoal">Profile Photographs &amp; About Me</h2>
+
+          <!-- Photo Uploads -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="p-4 rounded-xl border border-sand bg-beige/40 space-y-3">
+              <div class="text-xs font-medium text-charcoal">Profile Photograph</div>
+              <div class="h-36 rounded-lg bg-ivory border border-sand overflow-hidden flex items-center justify-center">
+                ${p.profilePhoto ? `<img src="${escapeHtml(p.profilePhoto)}" alt="" class="w-full h-full object-contain" />` : `<span class="text-xs text-brown">No profile photo uploaded</span>`}
+              </div>
+              <div class="flex items-center gap-2">
+                <label class="px-3 py-1.5 rounded-lg bg-charcoal text-ivory text-xs font-medium cursor-pointer hover:bg-ink">
+                  Upload Photo
+                  <input type="file" id="profile-photo-upload" accept="image/*" class="hidden" />
+                </label>
+                ${p.profilePhoto ? `<button type="button" id="clear-profile-photo" class="text-xs text-red-700 hover:underline">Remove</button>` : ''}
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl border border-sand bg-beige/40 space-y-3">
+              <div class="text-xs font-medium text-charcoal">Homepage Hero Background Photograph</div>
+              <div class="h-36 rounded-lg bg-ivory border border-sand overflow-hidden flex items-center justify-center">
+                ${p.heroPhoto ? `<img src="${escapeHtml(p.heroPhoto)}" alt="" class="w-full h-full object-contain" />` : `<span class="text-xs text-brown">No hero photo uploaded</span>`}
+              </div>
+              <div class="flex items-center gap-2">
+                <label class="px-3 py-1.5 rounded-lg bg-charcoal text-ivory text-xs font-medium cursor-pointer hover:bg-ink">
+                  Upload Photo
+                  <input type="file" id="hero-photo-upload" accept="image/*" class="hidden" />
+                </label>
+                ${p.heroPhoto ? `<button type="button" id="clear-hero-photo" class="text-xs text-red-700 hover:underline">Remove</button>` : ''}
+              </div>
+            </div>
+          </div>
+
+          <!-- Text Details -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Full Name (English)</label>
+              <input type="text" id="pr-name" value="${escapeHtml(p.fullName)}" placeholder="Your Full Name" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Full Name (Nepali — Optional)</label>
+              <input type="text" id="pr-name-ne" value="${escapeHtml(p.fullNameNe)}" placeholder="तपाईंको पूरा नाम" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Professional Title (English)</label>
+              <input type="text" id="pr-title" value="${escapeHtml(p.title)}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Experience Highlight</label>
+              <input type="text" id="pr-exp" value="${escapeHtml(p.experienceYears)}" placeholder="Approx. 8 Years Experience" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-charcoal mb-1">Short Homepage Introduction</label>
+            <textarea id="pr-intro" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm">${escapeHtml(p.shortIntro)}</textarea>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-charcoal mb-1">Professional Background (About Me)</label>
+            <textarea id="pr-bg" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm">${escapeHtml(p.background)}</textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Design Philosophy</label>
+              <textarea id="pr-phil" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm">${escapeHtml(p.designPhilosophy)}</textarea>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Site Management Experience</label>
+              <textarea id="pr-site" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm">${escapeHtml(p.siteManagementExp)}</textarea>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-charcoal mb-1">Skills (comma-separated)</label>
+            <input type="text" id="pr-skills" value="${escapeHtml((p.skills || []).join(', '))}" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-charcoal mb-1">Work Experience (one entry per line: Role | Organization | Period | Summary)</label>
+            <textarea id="pr-work" rows="4" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-xs font-mono">${escapeHtml(expText)}</textarea>
+          </div>
+
+          <button type="submit" class="px-6 py-3 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">Save Profile &amp; About Details</button>
+        </form>
+      `;
+    }
+
+    function renderAdminContactTab() {
+      const c = state.data.contact;
+      return `
+        <form id="contact-form" class="max-w-3xl bg-ivory border border-sand rounded-2xl p-6 sm:p-8 space-y-5">
+          <h2 class="font-editorial text-2xl font-semibold text-charcoal">Contact Information &amp; Social Media Links</h2>
+          <p class="text-xs text-brown">All buttons on the Contact page (Call Now, WhatsApp Me, Email Me, Find My Location, Instagram, Facebook) update automatically from these fields.</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Phone Number</label>
+              <input type="text" id="ct-phone" value="${escapeHtml(c.phone)}" placeholder="+977-98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">WhatsApp Number (with country code)</label>
+              <input type="text" id="ct-whatsapp" value="${escapeHtml(c.whatsapp)}" placeholder="+97798XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Email Address</label>
+              <input type="email" id="ct-email" value="${escapeHtml(c.email)}" placeholder="name@yourdomain.com" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Office Location</label>
+              <input type="text" id="ct-office" value="${escapeHtml(c.officeLocation)}" placeholder="e.g., Jhamsikhel, Lalitpur, Nepal" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-medium text-charcoal mb-1">Google Maps Location Link</label>
+            <input type="url" id="ct-maps" value="${escapeHtml(c.googleMapsUrl)}" placeholder="https://maps.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Instagram Profile URL</label>
+              <input type="url" id="ct-ig" value="${escapeHtml(c.instagramUrl)}" placeholder="https://instagram.com/..." class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">Facebook Profile URL</label>
+              <input type="url" id="ct-fb" value="${escapeHtml(c.facebookUrl)}" placeholder="https://facebook.com/..." class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-charcoal mb-1">LinkedIn Profile URL</label>
+              <input type="url" id="ct-li" value="${escapeHtml(c.linkedinUrl)}" placeholder="https://linkedin.com/in/..." class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+            </div>
+          </div>
+
+          <button type="submit" class="px-6 py-3 rounded-xl bg-charcoal text-ivory text-sm font-medium hover:bg-ink transition-colors">Save Contact &amp; Social Links</button>
+        </form>
+      `;
+    }
+
+    function renderAdminQrTab() {
+      const publicUrl = state.data.contact.publicBaseUrl || '';
+      const activeUrl = getShareableUrl('#/');
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-6 bg-ivory border border-sand rounded-2xl p-6 space-y-5">
+            <h2 class="font-editorial text-2xl font-semibold text-charcoal">Public Portfolio URL &amp; QR Generator</h2>
+            <p class="text-xs text-brown leading-relaxed">Set your deployed domain (e.g. <code>https://yourname.com.np</code>) so generated QR codes for your printed business cards always point to your clean, permanent URL.</p>
+
+            <form id="qr-url-form" class="space-y-3">
+              <div>
+                <label class="block text-xs font-medium text-charcoal mb-1">Public Portfolio Domain URL</label>
+                <input type="url" id="qr-base-url" value="${escapeHtml(publicUrl)}" placeholder="https://yourname.com.np" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-sm" />
+              </div>
+              <button type="submit" class="px-5 py-2.5 rounded-xl bg-charcoal text-ivory text-xs font-medium hover:bg-ink transition-colors">Save Domain &amp; Update QR</button>
+            </form>
+
+            <div class="pt-4 border-t border-sand flex flex-col items-center">
+              <div class="bg-white p-4 rounded-xl border border-sand">
+                <canvas id="admin-qr-canvas" width="220" height="220" class="w-48 h-48"></canvas>
+              </div>
+              <p class="text-[11px] text-brown mt-2 break-all text-center">${escapeHtml(activeUrl)}</p>
+              <div class="mt-4 flex gap-2.5">
+                <button type="button" id="admin-qr-download" class="px-4 py-2 rounded-lg bg-gold text-charcoal text-xs font-medium hover:bg-goldlight">Download High-Res PNG</button>
+                <button type="button" data-action="copy-home-url" class="px-4 py-2 rounded-lg border border-sand bg-beige text-charcoal text-xs font-medium">Copy URL</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Luxury Business Card Preview -->
+          <div class="lg:col-span-6 space-y-4">
+            <h2 class="font-editorial text-2xl font-semibold text-charcoal">Business Card Preview (Print Ready Concept)</h2>
+            <!-- Front -->
+            <div class="aspect-[1.75/1] bg-charcoal text-ivory rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-lg border border-gold/30">
+              <div class="flex items-center justify-between">
+                <span class="w-9 h-9 rounded-full border border-gold/70 flex items-center justify-center font-editorial text-lg text-goldlight">
+                  ${escapeHtml(getDisplayName().split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join('') || 'ID')}
+                </span>
+                <span class="text-[10px] uppercase tracking-[0.2em] text-goldlight">Nepal</span>
+              </div>
+              <div>
+                <div class="font-editorial text-2xl sm:text-3xl font-semibold tracking-wide">${escapeHtml(getDisplayName())}</div>
+                <div class="text-[11px] uppercase tracking-[0.14em] text-goldlight mt-1">${escapeHtml(getDisplayTitle())}</div>
+              </div>
+              <div class="text-[11px] text-ivory/70 flex flex-wrap gap-x-4 gap-y-1">
+                ${state.data.contact.phone ? `<span>${escapeHtml(state.data.contact.phone)}</span>` : '<span>+977-XXXXXXXXXX</span>'}
+                ${state.data.contact.email ? `<span>${escapeHtml(state.data.contact.email)}</span>` : '<span>email@domain.com</span>'}
+              </div>
+            </div>
+
+            <!-- Back with QR -->
+            <div class="aspect-[1.75/1] bg-ivory text-charcoal rounded-2xl p-6 sm:p-8 flex items-center justify-between shadow-md border border-sand">
+              <div class="space-y-2 max-w-[55%]">
+                <div class="text-[10px] uppercase tracking-[0.18em] text-gold font-semibold">Scan to View Portfolio</div>
+                <div class="font-editorial text-xl sm:text-2xl font-semibold leading-tight">Interior Design &amp; Site Management</div>
+                <p class="text-[11px] text-brown break-all">${escapeHtml(activeUrl)}</p>
+              </div>
+              <div class="bg-white p-2.5 rounded-xl border border-sand shrink-0">
+                <canvas id="admin-card-qr-canvas" width="120" height="120" class="w-24 h-24 sm:w-28 sm:h-28"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAdminFirebaseTab() {
+      const savedCfg = FirebaseAdapter.getSavedConfig();
+      const cfgStr = savedCfg ? JSON.stringify(savedCfg, null, 2) : '';
+      return `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-6 bg-ivory border border-sand rounded-2xl p-6 space-y-5">
+            <div class="flex items-center justify-between">
+              <h2 class="font-editorial text-2xl font-semibold text-charcoal">Firebase Cloud Configuration</h2>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-medium ${FirebaseAdapter.enabled ? 'bg-green-100 text-green-800' : 'bg-beige text-brown'}">
+                ${FirebaseAdapter.enabled ? 'Connected' : 'Local IndexedDB Mode'}
+              </span>
+            </div>
+            <p class="text-xs text-brown leading-relaxed">
+              Paste your Firebase Web App config JSON below to enable <strong>Firebase Authentication</strong>, <strong>Cloud Firestore</strong>, and <strong>Firebase Storage</strong>. Your config is stored only in your browser or hosting environment — never hardcoded in public source files.
+            </p>
+
+            <form id="firebase-config-form" class="space-y-3">
+              <textarea id="fb-config-json" rows="7" class="w-full px-3.5 py-2.5 rounded-xl border border-sand bg-white text-xs font-mono" placeholder='{
+  "apiKey": "YOUR_WEB_API_KEY",
+  "authDomain": "your-project.firebaseapp.com",
+  "projectId": "your-project",
+  "storageBucket": "your-project.appspot.com",
+  "messagingSenderId": "...",
+  "appId": "..."
+}'>${escapeHtml(cfgStr)}</textarea>
+              <div class="flex flex-wrap gap-2.5">
+                <button type="submit" class="px-5 py-2.5 rounded-xl bg-charcoal text-ivory text-xs font-medium hover:bg-ink transition-colors">Connect Firebase</button>
+                ${savedCfg ? `<button type="button" id="fb-disconnect-btn" class="px-4 py-2.5 rounded-xl border border-sand text-xs text-red-700 hover:bg-red-50">Disconnect Firebase</button>` : ''}
+              </div>
+            </form>
+
+            <!-- JSON Backup Export / Import -->
+            <div class="pt-5 border-t border-sand space-y-3">
+              <h3 class="text-sm font-semibold text-charcoal">Local Backup &amp; Restore</h3>
+              <div class="flex flex-wrap gap-2.5">
+                <button type="button" id="export-backup-btn" class="px-4 py-2 rounded-lg border border-sand bg-beige hover:border-gold text-xs font-medium text-charcoal">Export Portfolio JSON</button>
+                <label class="px-4 py-2 rounded-lg border border-sand bg-ivory hover:border-gold text-xs font-medium text-charcoal cursor-pointer">
+                  Import JSON Backup
+                  <input type="file" id="import-backup-input" accept="application/json" class="hidden" />
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Firebase Setup Guide & Security Rules -->
+          <div class="lg:col-span-6 bg-beige/50 border border-sand rounded-2xl p-6 space-y-4">
+            <h2 class="font-editorial text-2xl font-semibold text-charcoal">Firebase Setup Instructions</h2>
+            <ol class="list-decimal list-inside text-xs text-ink/90 space-y-2 leading-relaxed">
+              <li>Create a project at <strong>console.firebase.google.com</strong> and register a Web App.</li>
+              <li>Enable <strong>Authentication → Email/Password</strong> and create your single admin user account.</li>
+              <li>Create a <strong>Cloud Firestore</strong> database and apply the security rules below.</li>
+              <li>Enable <strong>Firebase Storage</strong> for full-resolution project photographs and apply the Storage rules below.</li>
+              <li>Paste your Web App config JSON on the left (or inject <code>window.__FIREBASE_CONFIG__</code> on your hosting provider such as Firebase Hosting, Vercel, or Netlify).</li>
+            </ol>
+
+            <div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-brown mb-1">Firestore Security Rules</div>
+              <pre class="bg-charcoal text-ivory/90 text-[11px] p-3.5 rounded-xl overflow-x-auto">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+  }
+}</pre>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-brown mb-1">Firebase Storage Security Rules</div>
+              <pre class="bg-charcoal text-ivory/90 text-[11px] p-3.5 rounded-xl overflow-x-auto">rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   &amp;&amp; request.resource.size &lt; 15 * 1024 * 1024
+                   &amp;&amp; request.resource.contentType.matches('image/.*');
+    }
+  }
+}</pre>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       10. MAIN RENDER PIPELINE & EVENT BINDING
+    ========================================================================= */
+    function renderApp() {
+      const route = getCurrentRoute();
+      updateSEO(route);
+      updateChrome();
+
+      const main = document.getElementById('app-main');
+      if (route.page === 'home') {
+        main.innerHTML = renderHomeView();
+      } else if (route.page === 'projects') {
+        main.innerHTML = renderProjectsSectionHtml(false);
+      } else if (route.page === 'project') {
+        main.innerHTML = renderProjectDetailView(route.slug);
+      } else if (route.page === 'about') {
+        main.innerHTML = renderAboutView();
+      } else if (route.page === 'contact') {
+        main.innerHTML = renderContactView();
+      } else if (route.page === 'admin') {
+        main.innerHTML = renderAdminView();
+      } else {
+        main.innerHTML = renderHomeView();
+      }
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      bindDynamicEvents(route);
+    }
+
+    function bindDynamicEvents(route) {
+      // Category filter buttons
+      document.querySelectorAll('[data-cat-filter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.selectedCategory = btn.getAttribute('data-cat-filter');
+          renderApp();
+        });
+      });
+
+      // Share / Copy project link buttons
+      document.querySelectorAll('[data-share-slug]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const slug = btn.getAttribute('data-share-slug');
+          copyTextToClipboard(getShareableUrl(`#/project/${encodeURIComponent(slug)}`));
+        });
+      });
+
+      document.querySelectorAll('[data-qr-slug]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const slug = btn.getAttribute('data-qr-slug');
+          const proj = state.data.projects.find((p) => p.slug === slug);
+          openQrModal(
+            getShareableUrl(`#/project/${encodeURIComponent(slug)}`),
+            proj ? proj.name : t('qr_modal_title')
+          );
+        });
+      });
+
+      document.querySelectorAll('[data-action="open-qr-home"]').forEach((btn) => {
+        btn.addEventListener('click', () => openQrModal(getShareableUrl('#/'), getDisplayName()));
+      });
+
+      document.querySelectorAll('[data-action="copy-home-url"]').forEach((btn) => {
+        btn.addEventListener('click', () => copyTextToClipboard(getShareableUrl('#/')));
+      });
+
+      document.querySelectorAll('[data-missing-contact]').forEach((btn) => {
+        btn.addEventListener('click', () => showToast(t('toast_contact_missing'), 'error'));
+      });
+
+      // Contact QR Canvas
+      const contactQr = document.getElementById('contact-qr-canvas');
+      if (contactQr) MiniQR.renderToCanvas(contactQr, getShareableUrl('#/'));
+
+      // Project Detail Gallery Controls + Touch Swipe
+      if (route.page === 'project') {
+        const proj = state.data.projects.find((p) => p.slug === route.slug || p.id === route.slug);
+        if (proj && proj.photos && proj.photos.length) {
+          const prevBtn = document.getElementById('gallery-prev');
+          const nextBtn = document.getElementById('gallery-next');
+          const mainImg = document.getElementById('gallery-main-img');
+          const openLb = document.getElementById('gallery-open-lb');
+          const stage = document.getElementById('gallery-stage');
+
+          const stepPhoto = (delta) => {
+            state.activeGalleryIndex = (state.activeGalleryIndex + delta + proj.photos.length) % proj.photos.length;
+            renderApp();
+          };
+
+          if (prevBtn) prevBtn.addEventListener('click', () => stepPhoto(-1));
+          if (nextBtn) nextBtn.addEventListener('click', () => stepPhoto(1));
+          if (openLb) openLb.addEventListener('click', () => openLightbox(proj));
+          if (mainImg) mainImg.addEventListener('click', () => openLightbox(proj));
+
+          document.querySelectorAll('[data-thumb-idx]').forEach((th) => {
+            th.addEventListener('click', () => {
+              state.activeGalleryIndex = Number(th.getAttribute('data-thumb-idx'));
+              renderApp();
+            });
+          });
+
+          // Mobile touch swipe
+          if (stage) {
+            let startX = 0;
+            stage.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+            stage.addEventListener('touchend', (e) => {
+              const dx = e.changedTouches[0].clientX - startX;
+              if (Math.abs(dx) > 45) stepPhoto(dx < 0 ? 1 : -1);
+            }, { passive: true });
+          }
+        }
+      }
+
+      // Admin Dashboard Events
+      if (route.page === 'admin') {
+        bindAdminEvents();
+      }
+    }
+
+    function bindAdminEvents() {
+      // Login forms
+      const localLogin = document.getElementById('local-login-form');
+      if (localLogin) {
+        localLogin.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const pass = document.getElementById('local-passcode').value.trim();
+          if (pass.length < 4) return;
+          const hashed = await hashString(pass);
+          const stored = safeLSGet('portfolio_admin_hash');
+          if (!stored) {
+            safeLSSet('portfolio_admin_hash', hashed);
+            safeLSSet('portfolio_admin_session', '1');
+            state.isAdminAuthenticated = true;
+            showToast('Admin passcode created & unlocked');
+            renderApp();
+          } else if (stored === hashed) {
+            safeLSSet('portfolio_admin_session', '1');
+            state.isAdminAuthenticated = true;
+            showToast('Signed in to Admin Dashboard');
+            renderApp();
+          } else {
+            showToast('Incorrect admin passcode', 'error');
+          }
+        });
+      }
+
+      const fbLogin = document.getElementById('firebase-login-form');
+      if (fbLogin) {
+        fbLogin.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const email = document.getElementById('fb-login-email').value.trim();
+          const pass = document.getElementById('fb-login-pass').value;
+          const res = await FirebaseAdapter.signIn(email, pass);
+          if (res.ok) {
+            state.isAdminAuthenticated = true;
+            showToast('Signed in with Firebase Auth');
+            renderApp();
+          } else {
+            showToast(res.error, 'error');
+          }
+        });
+      }
+
+      const logoutBtn = document.getElementById('admin-logout-btn');
+      if (logoutBtn) {
+        logoutBtn.addEventListener('click', async () => {
+          await FirebaseAdapter.signOut();
+          safeLSRemove('portfolio_admin_session');
+          state.isAdminAuthenticated = false;
+          showToast('Signed out');
+          renderApp();
+        });
+      }
+
+      // Admin Tabs
+      document.querySelectorAll('[data-admin-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.adminTab = btn.getAttribute('data-admin-tab');
+          renderApp();
+        });
+      });
+
+      // Projects Tab
+      const photosInput = document.getElementById('pf-photos-input');
+      if (photosInput) {
+        photosInput.addEventListener('change', async (e) => {
+          const files = Array.from(e.target.files || []);
+          for (const f of files) {
+            const url = await processUploadedImage(f, 'projects');
+            state.draftPhotos.push({
+              id: 'ph_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
+              url,
+              caption: '',
+              angle: 'general',
+              isCover: state.draftPhotos.length === 0,
+            });
+          }
+          refreshDraftPhotosUI();
+        });
+      }
+
+      const cancelEdit = document.getElementById('cancel-edit-project');
+      if (cancelEdit) {
+        cancelEdit.addEventListener('click', () => {
+          state.editingProjectId = null;
+          state.draftPhotos = [];
+          renderApp();
+        });
+      }
+
+      const projForm = document.getElementById('project-form');
+      if (projForm) {
+        bindDraftPhotoActions();
+        projForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const name = document.getElementById('pf-name').value.trim();
+          if (!name) return;
+
+          const existing = state.editingProjectId
+            ? state.data.projects.find((p) => p.id === state.editingProjectId)
+            : null;
+
+          let slug = existing ? existing.slug : slugify(name);
+          if (!existing && state.data.projects.some((p) => p.slug === slug)) {
+            slug = `${slug}-${Date.now().toString().slice(-4)}`;
+          }
+
+          // Ensure one cover if photos exist
+          if (state.draftPhotos.length > 0 && !state.draftPhotos.some((ph) => ph.isCover)) {
+            state.draftPhotos[0].isCover = true;
+          }
+
+          const record = {
+            id: existing ? existing.id : ('proj_' + Date.now()),
+            slug,
+            name,
+            category: document.getElementById('pf-category').value,
+            location: document.getElementById('pf-location').value.trim(),
+            duration: document.getElementById('pf-duration').value.trim(),
+            completionDate: document.getElementById('pf-date').value.trim(),
+            role: document.getElementById('pf-role').value.trim(),
+            description: document.getElementById('pf-desc').value.trim(),
+            responsibilities: document.getElementById('pf-resp').value.trim(),
+            materials: document.getElementById('pf-materials').value.trim(),
+            challenges: document.getElementById('pf-challenges').value.trim(),
+            photos: state.draftPhotos.map((ph) => ({ ...ph })),
+            createdAt: existing ? existing.createdAt : new Date().toISOString(),
+            updatedAt: new Date().toISOString(),
+          };
+
+          if (existing) {
+            const idx = state.data.projects.findIndex((p) => p.id === existing.id);
+            state.data.projects[idx] = record;
+          } else {
+            state.data.projects.unshift(record);
+          }
+
+          state.editingProjectId = null;
+          state.draftPhotos = [];
+          await persistData();
+          showToast(t('toast_saved'));
+          renderApp();
+        });
+      }
+
+      document.querySelectorAll('[data-edit-project]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-edit-project');
+          const proj = state.data.projects.find((p) => p.id === id);
+          if (!proj) return;
+          state.editingProjectId = id;
+          state.draftPhotos = (proj.photos || []).map((ph) => ({ ...ph }));
+          renderApp();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      document.querySelectorAll('[data-delete-project]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-delete-project');
+          const proj = state.data.projects.find((p) => p.id === id);
+          if (!proj) return;
+          openConfirmModal(
+            'Delete Project',
+            `Are you sure you want to permanently delete "${proj.name}" and its gallery entries?`,
+            async () => {
+              state.data.projects = state.data.projects.filter((p) => p.id !== id);
+              if (state.editingProjectId === id) {
+                state.editingProjectId = null;
+                state.draftPhotos = [];
+              }
+              await FirebaseAdapter.deleteProjectRemote(id);
+              await persistData();
+              showToast(t('toast_deleted'));
+              renderApp();
+            }
+          );
+        });
+      });
+
+      // Categories Tab
+      const catForm = document.getElementById('category-form');
+      if (catForm) {
+        catForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const en = document.getElementById('cat-en').value.trim();
+          const ne = document.getElementById('cat-ne').value.trim() || en;
+          if (!en) return;
+          const id = slugify(en);
+          if (state.data.categories.some((c) => c.id === id)) {
+            showToast('Category already exists', 'error');
+            return;
+          }
+          state.data.categories.push({ id, en, ne, builtIn: false });
+          await persistData();
+          showToast(t('toast_saved'));
+          renderApp();
+        });
+      }
+
+      document.querySelectorAll('[data-delete-cat]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const id = btn.getAttribute('data-delete-cat');
+          state.data.categories = state.data.categories.filter((c) => c.id !== id);
+          await persistData();
+          showToast(t('toast_saved'));
+          renderApp();
+        });
+      });
+
+      // Profile & About Tab
+      const profUpload = document.getElementById('profile-photo-upload');
+      if (profUpload) {
+        profUpload.addEventListener('change', async (e) => {
+          const f = e.target.files && e.target.files[0];
+          if (!f) return;
+          state.data.profile.profilePhoto = await processUploadedImage(f, 'profile');
+          await persistData();
+          showToast('Profile photograph updated');
+          renderApp();
+        });
+      }
+      const clearProf = document.getElementById('clear-profile-photo');
+      if (clearProf) {
+        clearProf.addEventListener('click', async () => {
+          state.data.profile.profilePhoto = '';
+          await persistData();
+          renderApp();
+        });
+      }
+
+      const heroUpload = document.getElementById('hero-photo-upload');
+      if (heroUpload) {
+        heroUpload.addEventListener('change', async (e) => {
+          const f = e.target.files && e.target.files[0];
+          if (!f) return;
+          state.data.profile.heroPhoto = await processUploadedImage(f, 'hero');
+          await persistData();
+          showToast('Hero photograph updated');
+          renderApp();
+        });
+      }
+      const clearHero = document.getElementById('clear-hero-photo');
+      if (clearHero) {
+        clearHero.addEventListener('click', async () => {
+          state.data.profile.heroPhoto = '';
+          await persistData();
+          renderApp();
+        });
+      }
+
+      const profileForm = document.getElementById('profile-form');
+      if (profileForm) {
+        profileForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const p = state.data.profile;
+          p.fullName = document.getElementById('pr-name').value.trim();
+          p.fullNameNe = document.getElementById('pr-name-ne').value.trim();
+          p.title = document.getElementById('pr-title').value.trim() || DEFAULT_DATA.profile.title;
+          p.experienceYears = document.getElementById('pr-exp').value.trim() || DEFAULT_DATA.profile.experienceYears;
+          p.shortIntro = document.getElementById('pr-intro').value.trim();
+          p.background = document.getElementById('pr-bg').value.trim();
+          p.designPhilosophy = document.getElementById('pr-phil').value.trim();
+          p.siteManagementExp = document.getElementById('pr-site').value.trim();
+          p.skills = document.getElementById('pr-skills').value.split(',').map((s) => s.trim()).filter(Boolean);
+
+          const workLines = document.getElementById('pr-work').value.split('\n').map((s) => s.trim()).filter(Boolean);
+          p.workExperience = workLines.map((line) => {
+            const [role = '', organization = '', period = '', summary = ''] = line.split('|').map((x) => x.trim());
+            return { role, organization, period, summary };
+          });
+
+          await persistData();
+          showToast(t('toast_saved'));
+          renderApp();
+        });
+      }
+
+      // Contact Tab
+      const contactForm = document.getElementById('contact-form');
+      if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const c = state.data.contact;
+          c.phone = document.getElementById('ct-phone').value.trim();
+          c.whatsapp = document.getElementById('ct-whatsapp').value.trim();
+          c.email = document.getElementById('ct-email').value.trim();
+          c.officeLocation = document.getElementById('ct-office').value.trim();
+          c.googleMapsUrl = document.getElementById('ct-maps').value.trim();
+          c.instagramUrl = document.getElementById('ct-ig').value.trim();
+          c.facebookUrl = document.getElementById('ct-fb').value.trim();
+          c.linkedinUrl = document.getElementById('ct-li').value.trim();
+          await persistData();
+          showToast(t('toast_saved'));
+        });
+      }
+
+      // QR Tab
+      const adminQrCanvas = document.getElementById('admin-qr-canvas');
+      const cardQrCanvas = document.getElementById('admin-card-qr-canvas');
+      if (adminQrCanvas) MiniQR.renderToCanvas(adminQrCanvas, getShareableUrl('#/'));
+      if (cardQrCanvas) MiniQR.renderToCanvas(cardQrCanvas, getShareableUrl('#/'));
+
+      const qrUrlForm = document.getElementById('qr-url-form');
+      if (qrUrlForm) {
+        qrUrlForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          state.data.contact.publicBaseUrl = document.getElementById('qr-base-url').value.trim();
+          await persistData();
+          showToast(t('toast_saved'));
+          renderApp();
+        });
+      }
+
+      const adminQrDl = document.getElementById('admin-qr-download');
+      if (adminQrDl && adminQrCanvas) {
+        adminQrDl.addEventListener('click', () => downloadCanvasPng(adminQrCanvas, 'portfolio-qr.png'));
+      }
+
+      // Firebase & Backup Tab
+      const fbForm = document.getElementById('firebase-config-form');
+      if (fbForm) {
+        fbForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const raw = document.getElementById('fb-config-json').value.trim();
+          try {
+            const parsed = JSON.parse(raw);
+            const res = await FirebaseAdapter.init(parsed);
+            if (res.ok) {
+              safeLSSet('portfolio_firebase_config', JSON.stringify(parsed));
+              showToast('Firebase connected successfully');
+              renderApp();
+            } else {
+              showToast(res.error, 'error');
+            }
+          } catch {
+            showToast('Invalid JSON format for Firebase config', 'error');
+          }
+        });
+      }
+
+      const fbDis = document.getElementById('fb-disconnect-btn');
+      if (fbDis) {
+        fbDis.addEventListener('click', async () => {
+          await FirebaseAdapter.signOut();
+          FirebaseAdapter.enabled = false;
+          safeLSRemove('portfolio_firebase_config');
+          showToast('Disconnected Firebase — switched to Local IndexedDB');
+          renderApp();
+        });
+      }
+
+      const expBtn = document.getElementById('export-backup-btn');
+      if (expBtn) {
+        expBtn.addEventListener('click', () => {
+          const blob = new Blob([JSON.stringify(state.data, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `nepal-portfolio-backup-${new Date().toISOString().slice(0, 10)}.json`;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        });
+      }
+
+      const impInput = document.getElementById('import-backup-input');
+      if (impInput) {
+        impInput.addEventListener('change', async (e) => {
+          const f = e.target.files && e.target.files[0];
+          if (!f) return;
+          try {
+            const text = await f.text();
+            const parsed = JSON.parse(text);
+            if (!parsed || !parsed.profile || !Array.isArray(parsed.projects)) {
+              throw new Error('Invalid backup structure');
+            }
+            state.data = {
+              profile: { ...DEFAULT_DATA.profile, ...parsed.profile },
+              contact: { ...DEFAULT_DATA.contact, ...(parsed.contact || {}) },
+              categories: parsed.categories && parsed.categories.length ? parsed.categories : DEFAULT_DATA.categories,
+              projects: parsed.projects,
+            };
+            await persistData();
+            showToast('Portfolio backup restored');
+            renderApp();
+          } catch {
+            showToast('Could not import backup JSON', 'error');
+          }
+        });
+      }
+    }
+
+    function refreshDraftPhotosUI() {
+      const box = document.getElementById('draft-photos-list');
+      if (!box) return;
+      box.innerHTML = renderDraftPhotosHtml();
+      bindDraftPhotoActions();
+    }
+
+    function bindDraftPhotoActions() {
+      document.querySelectorAll('[data-photo-angle]').forEach((sel) => {
+        sel.addEventListener('change', () => {
+          const idx = Number(sel.getAttribute('data-photo-angle'));
+          if (state.draftPhotos[idx]) state.draftPhotos[idx].angle = sel.value;
+        });
+      });
+
+      document.querySelectorAll('[data-photo-caption]').forEach((inp) => {
+        inp.addEventListener('input', () => {
+          const idx = Number(inp.getAttribute('data-photo-caption'));
+          if (state.draftPhotos[idx]) state.draftPhotos[idx].caption = inp.value;
+        });
+      });
+
+      document.querySelectorAll('[data-photo-cover]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-photo-cover'));
+          state.draftPhotos.forEach((ph, i) => { ph.isCover = i === idx; });
+          refreshDraftPhotosUI();
+        });
+      });
+
+      document.querySelectorAll('[data-photo-move]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const [idxStr, dirStr] = btn.getAttribute('data-photo-move').split(':');
+          const idx = Number(idxStr);
+          const next = idx + Number(dirStr);
+          if (next < 0 || next >= state.draftPhotos.length) return;
+          const tmp = state.draftPhotos[idx];
+          state.draftPhotos[idx] = state.draftPhotos[next];
+          state.draftPhotos[next] = tmp;
+          refreshDraftPhotosUI();
+        });
+      });
+
+      document.querySelectorAll('[data-photo-remove]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-photo-remove'));
+          state.draftPhotos.splice(idx, 1);
+          if (state.draftPhotos.length && !state.draftPhotos.some((p) => p.isCover)) {
+            state.draftPhotos[0].isCover = true;
+          }
+          refreshDraftPhotosUI();
+        });
+      });
+    }
+
+    /* =========================================================================
+       11. FULL-SCREEN LIGHTBOX WITH ZOOM, PAN & SWIPE
+    ========================================================================= */
+    let activeLightboxProject = null;
+
+    function openLightbox(project) {
+      activeLightboxProject = project;
+      state.lightboxOpen = true;
+      state.lightboxZoom = 1;
+      state.lightboxPanX = 0;
+      state.lightboxPanY = 0;
+      document.getElementById('lightbox-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      updateLightboxUI();
+    }
+
+    function closeLightbox() {
+      state.lightboxOpen = false;
+      activeLightboxProject = null;
+      document.getElementById('lightbox-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightboxUI() {
+      if (!activeLightboxProject || !activeLightboxProject.photos.length) return;
+      const photos = activeLightboxProject.photos;
+      const ph = photos[state.activeGalleryIndex];
+      const img = document.getElementById('lb-img');
+      img.src = ph.url;
+      img.alt = ph.caption || activeLightboxProject.name;
+      img.style.transform = `translate(${state.lightboxPanX}px, ${state.lightboxPanY}px) scale(${state.lightboxZoom})`;
+      img.style.cursor = state.lightboxZoom > 1 ? 'grab' : 'zoom-in';
+
+      document.getElementById('lb-counter').textContent = I18N[state.lang].img_of(state.activeGalleryIndex + 1, photos.length);
+      document.getElementById('lb-angle').textContent = ph.angle ? (t('angle_labels')[ph.angle] || ph.angle) : '';
+      document.getElementById('lb-caption').textContent = ph.caption || activeLightboxProject.name;
+      document.getElementById('lb-zoom-level').textContent = `${Math.round(state.lightboxZoom * 100)}%`;
+
+      document.getElementById('lb-prev').classList.toggle('hidden', photos.length <= 1);
+      document.getElementById('lb-next').classList.toggle('hidden', photos.length <= 1);
+    }
+
+    function stepLightbox(delta) {
+      if (!activeLightboxProject) return;
+      const len = activeLightboxProject.photos.length;
+      state.activeGalleryIndex = (state.activeGalleryIndex + delta + len) % len;
+      state.lightboxZoom = 1;
+      state.lightboxPanX = 0;
+      state.lightboxPanY = 0;
+      updateLightboxUI();
+    }
+
+    /* =========================================================================
+       12. QR MODAL HELPER
+    ========================================================================= */
+    let currentQrUrl = '';
+
+    function openQrModal(url, title) {
+      currentQrUrl = url;
+      document.getElementById('qr-modal-title').textContent = title || t('qr_modal_title');
+      document.getElementById('qr-modal-subtitle').textContent = url;
+      const canvas = document.getElementById('qr-modal-canvas');
+      MiniQR.renderToCanvas(canvas, url);
+      document.getElementById('qr-modal').classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function closeQrModal() {
+      document.getElementById('qr-modal').classList.add('hidden');
+    }
+
+    function downloadCanvasPng(canvas, filename) {
+      const a = document.createElement('a');
+      a.href = canvas.toDataURL('image/png');
+      a.download = filename;
+      a.click();
+    }
+
+    /* =========================================================================
+       13. GLOBAL LISTENERS & BOOTSTRAP
+    ========================================================================= */
+    function initGlobalListeners() {
+      // Language Switcher
+      document.getElementById('lang-en-btn').addEventListener('click', () => {
+        state.lang = 'en';
+        safeLSSet('portfolio_lang', 'en');
+        renderApp();
+      });
+      document.getElementById('lang-ne-btn').addEventListener('click', () => {
+        state.lang = 'ne';
+        safeLSSet('portfolio_lang', 'ne');
+        renderApp();
+      });
+
+      // Mobile Menu
+      const mobBtn = document.getElementById('mobile-menu-btn');
+      const mobMenu = document.getElementById('mobile-menu');
+      mobBtn.addEventListener('click', () => {
+        const isHidden = mobMenu.classList.toggle('hidden');
+        mobBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((a) => {
+        a.addEventListener('click', () => {
+          mobMenu.classList.add('hidden');
+          mobBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Header & Footer Share / QR
+      document.getElementById('header-qr-btn').addEventListener('click', () => openQrModal(getShareableUrl(window.location.hash || '#/'), getDisplayName()));
+      document.getElementById('footer-qr-btn').addEventListener('click', () => openQrModal(getShareableUrl('#/'), getDisplayName()));
+      document.getElementById('footer-copy-link-btn').addEventListener('click', () => copyTextToClipboard(getShareableUrl('#/')));
+
+      // QR Modal Buttons
+      document.getElementById('qr-modal-close').addEventListener('click', closeQrModal);
+      document.getElementById('qr-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'qr-modal') closeQrModal();
+      });
+      document.getElementById('qr-copy-url-btn').addEventListener('click', () => copyTextToClipboard(currentQrUrl));
+      document.getElementById('qr-download-png-btn').addEventListener('click', () => {
+        downloadCanvasPng(document.getElementById('qr-modal-canvas'), 'portfolio-qr-code.png');
+      });
+      document.getElementById('qr-native-share-btn').addEventListener('click', () => {
+        if (navigator.share) {
+          navigator.share({ title: getDisplayName(), url: currentQrUrl }).catch(() => {});
+        } else {
+          copyTextToClipboard(currentQrUrl);
+        }
+      });
+
+      // Confirm Modal Buttons
+      document.getElementById('confirm-cancel').addEventListener('click', closeConfirmModal);
+      document.getElementById('confirm-ok').addEventListener('click', () => {
+        const cb = state.confirmCallback;
+        closeConfirmModal();
+        if (typeof cb === 'function') cb();
+      });
+
+      // Lightbox Controls
+      document.getElementById('lb-close').addEventListener('click', closeLightbox);
+      document.getElementById('lb-prev').addEventListener('click', () => stepLightbox(-1));
+      document.getElementById('lb-next').addEventListener('click', () => stepLightbox(1));
+      document.getElementById('lb-zoom-in').addEventListener('click', () => {
+        state.lightboxZoom = Math.min(3.5, +(state.lightboxZoom + 0.5).toFixed(2));
+        updateLightboxUI();
+      });
+      document.getElementById('lb-zoom-out').addEventListener('click', () => {
+        state.lightboxZoom = Math.max(1, +(state.lightboxZoom - 0.5).toFixed(2));
+        if (state.lightboxZoom === 1) { state.lightboxPanX = 0; state.lightboxPanY = 0; }
+        updateLightboxUI();
+      });
+      document.getElementById('lb-zoom-reset').addEventListener('click', () => {
+        state.lightboxZoom = 1;
+        state.lightboxPanX = 0;
+        state.lightboxPanY = 0;
+        updateLightboxUI();
+      });
+
+      const lbImg = document.getElementById('lb-img');
+      const lbStage = document.getElementById('lb-stage');
+      let dragging = false, dragStartX = 0, dragStartY = 0, panStartX = 0, panStartY = 0, touchStartX = 0;
+
+      lbImg.addEventListener('dblclick', () => {
+        state.lightboxZoom = state.lightboxZoom > 1 ? 1 : 2;
+        state.lightboxPanX = 0;
+        state.lightboxPanY = 0;
+        updateLightboxUI();
+      });
+
+      lbImg.addEventListener('mousedown', (e) => {
+        if (state.lightboxZoom <= 1) return;
+        dragging = true;
+        dragStartX = e.clientX;
+        dragStartY = e.clientY;
+        panStartX = state.lightboxPanX;
+        panStartY = state.lightboxPanY;
+      });
+      window.addEventListener('mousemove', (e) => {
+        if (!dragging) return;
+        state.lightboxPanX = panStartX + (e.clientX - dragStartX);
+        state.lightboxPanY = panStartY + (e.clientY - dragStartY);
+        updateLightboxUI();
+      });
+      window.addEventListener('mouseup', () => { dragging = false; });
+
+      lbStage.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+      }, { passive: true });
+      lbStage.addEventListener('touchend', (e) => {
+        if (state.lightboxZoom > 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 45) stepLightbox(dx < 0 ? 1 : -1);
+      }, { passive: true });
+
+      // Keyboard navigation
+      window.addEventListener('keydown', (e) => {
+        if (state.lightboxOpen) {
+          if (e.key === 'Escape') closeLightbox();
+          else if (e.key === 'ArrowLeft') stepLightbox(-1);
+          else if (e.key === 'ArrowRight') stepLightbox(1);
+          else if (e.key === '+' || e.key === '=') {
+            state.lightboxZoom = Math.min(3.5, +(state.lightboxZoom + 0.5).toFixed(2));
+            updateLightboxUI();
+          } else if (e.key === '-') {
+            state.lightboxZoom = Math.max(1, +(state.lightboxZoom - 0.5).toFixed(2));
+            if (state.lightboxZoom === 1) { state.lightboxPanX = 0; state.lightboxPanY = 0; }
+            updateLightboxUI();
+          }
+        }
+      });
+
+      // Hash routing
+      window.addEventListener('hashchange', () => {
+        state.activeGalleryIndex = 0;
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        renderApp();
+      });
+    }
+
+    async function bootstrap() {
+      initGlobalListeners();
+
+      // 1. Load local persistent state immediately
+      const localData = await LocalDB.load();
+      if (localData) {
+        state.data = {
+          profile: { ...DEFAULT_DATA.profile, ...(localData.profile || {}) },
+          contact: { ...DEFAULT_DATA.contact, ...(localData.contact || {}) },
+          categories: localData.categories && localData.categories.length ? localData.categories : DEFAULT_DATA.categories,
+          projects: Array.isArray(localData.projects) ? localData.projects : [],
+        };
+      }
+
+      renderApp();
+
+      // 2. If Firebase config exists, initialize & sync cloud data
+      const fbCfg = FirebaseAdapter.getSavedConfig();
+      if (fbCfg) {
+        const res = await FirebaseAdapter.init(fbCfg);
+        if (res.ok) {
+          const remoteData = await FirebaseAdapter.syncLoad();
+          if (remoteData) {
+            state.data = remoteData;
+            await LocalDB.save(state.data);
+          }
+          renderApp();
+        }
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', bootstrap);
+  </script>
+</body>
+</html>
